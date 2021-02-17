@@ -1,5 +1,5 @@
 <details>
-<summary>2021-02-17 (Wed)</summary>
+<summary>0️⃣1️⃣ 2021-02-17 (Wed)</summary>
 <ul>
   <li> 회의 내용
     <ul>
