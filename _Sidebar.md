@@ -1,4 +1,4 @@
-- [홈 🏠](https://github.com/codestates/im25project6-client/wiki/Home-%F0%9F%8F%A0)
+- [홈 🏠](https://github.com/codestates/im25project6-client/wiki)
 
 - Team 👩🏻‍💻🧑🏻‍💻👩🏻‍💻🧑🏻‍💻
   - [Members 😃](https://github.com/codestates/im25project6-client/wiki/Members-%F0%9F%98%83)
