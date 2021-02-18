@@ -6,4 +6,4 @@
   - [Meeting 👨🏻‍🏫](https://github.com/codestates/im25project6-client/wiki/Meeting-%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%8F%AB)
 
 - Planning ⏳
-  - [Implementation 😤](https://github.com/codestates/naganda-client/wiki/Requirements)
+  - [Implementation 😤](https://github.com/codestates/naganda-client/wiki/Implementation-%F0%9F%98%A4)
