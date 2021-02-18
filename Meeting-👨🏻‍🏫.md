@@ -19,4 +19,21 @@
 </ul>
 </details>
 
-<br>
+<details>
+<summary>0️⃣2️⃣ 2021-02-18 (Thu)</summary>
+<ul>
+  <li> 회의 내용
+    <ul>
+      <li>프로젝트 주제선정 : 국내여행을 기준으로 하루여행을 계획하는 웹</li>
+      <li>프로젝트 이름선정 : 나간다(나도간다)</li>
+      <li>Bare minimum, Advanced, Nightmare별 기능설계</li>
+      <li>Wire Prame 작성 (미완성)</li>
+    </ul>
+  </li>
+  <li> 그외
+    <ul>
+      <li>웹 로고 구상해오기</li>
+    </ul>
+  </li>
+</ul>
+</details>
