@@ -37,3 +37,25 @@
   </li>
 </ul>
 </details>
+
+<details>
+<summary>0️⃣3️⃣ 2021-02-19 (Fri)</summary>
+<ul>
+  <li> 회의 내용
+    <ul>
+      <li>프로젝트 로고 확정</li>
+      <li>플로우 차트 작성 완료</li>
+      <li>스키마 가확정</li>
+      <li>Gitbook API 작성 및 공유 진행함(백엔드)</li>
+    </ul>
+  </li>
+  <li> 그외
+    <ul>
+      <li>Node Version : v14.15.5 로 통일</li>
+      <li>프론트, 백엔드 에서 사용할 기술스택 체크할 것</li>
+      <li>차주 API 작성 확정 후 움직이는 플로우차트 작성</li>
+      <li>Commit convention 은 재논의 예정, Eslint 도 구체적인 예시 확인예정</li>
+    </ul>
+  </li>
+</ul>
+</details>
