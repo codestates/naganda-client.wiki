@@ -1,8 +1,13 @@
+# Naming Convention 🐫
+- camelCase
+
 <br>
 
-# 컨벤션 🐫
-
-- ex) camelCase, PascalCase, snake_case
+# 개발환경 🚧
+- **Node.js** 14.15.5
+- **npm** 6.14.11
+- **eslint** recommended
+- only use **npm**
 
 <br>
 
@@ -42,14 +47,6 @@
 >
 > ### Additional context
 > 채널을 추가할 수 있도록 하며, 이때 채널을 추가할때 채널이름을 꼭 작성할 수 있도록 구현한다. (채널이름이 작성되지 않으면 채널이름을 요청하는 에러메세지를 보내도록 한다.)
-
-<br>
-
-# 개발환경 🚧
-- 추후에 결정할 예정
-- **Node.js** 14.15.5
-- **npm** 6.14.10 (확인예정)
-- **eslint** recommended
 
 <br>
 
