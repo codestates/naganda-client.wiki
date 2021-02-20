@@ -1,13 +1,13 @@
-# Naming Convention 🐫
-- camelCase
-
-<br>
-
 # 개발환경 🚧
 - **Node.js** 14.15.5
 - **npm** 6.14.11
 - **eslint** recommended
 - only use **npm**
+
+<br>
+
+# Naming Convention 🐫
+- camelCase
 
 <br>
 
@@ -18,35 +18,21 @@
 
 <br>
 
-# Issue 🗓
-### Example )
-> ### ISSUE
-> - Level:  `Sprint02`
-> - Type: `API`, `DELETE`
-> - Detail: 채널을 추가하는 것에 관련한 로직 구상 및 API 생성
->
-> ### TODO
-> 1. [ ] Request: authorization(Headers), channelName
-> 2. [ ] Response:
-> - 200 OK : response channels list
->
-> - 400 Bad Request : response error message
->
-> - 401 Unauthorized : response error message
->
-> - 500 Internal Server Error : response error
->
-> ### Estimated time
-> ### `2h`
->
-> ### Labels
-> - Estimated time: `E: 2h`
-> - Part : `Server`
-> - Sprint: `Sprint02`
-> - Urgency:`Middle`
->
-> ### Additional context
-> 채널을 추가할 수 있도록 하며, 이때 채널을 추가할때 채널이름을 꼭 작성할 수 있도록 구현한다. (채널이름이 작성되지 않으면 채널이름을 요청하는 에러메세지를 보내도록 한다.)
+# Issue 양식 🗓
+```
+## Suggestion
+>  제목만 보아도 무엇인지 알 수 있는 이슈 카드를 만들어주세요!
+
+## Condition
+- [ ] 제목 형식은 " " 이렇게 해주세요.
+- [ ] 작업 내용은 간략히 써주세요.
+- [ ] 오른쪽 Labels 에서 예상 시간을 설정해주세요.
+- [ ] 오른쪽 Projects 에서 해당하는 project 내용과 현재 상태를 설정해주세요.
+- [ ] 기타 및 이슈 사항이 있으시면 써주세요.
+
+## Description
+- 구체적으로 작성해야할 부분을 기록해주세요.
+```
 
 <br>
 
