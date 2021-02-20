@@ -1,5 +1,5 @@
 # Project Requirements
-STEP01까지는 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현될 예정입니다 :)
+### STEP01까지는 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현될 예정입니다 :)
 
 <br>
 
