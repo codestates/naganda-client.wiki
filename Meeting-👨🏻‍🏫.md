@@ -59,3 +59,19 @@
   </li>
 </ul>
 </details>
+
+<details>
+<summary>0️⃣4️⃣ 2021-02-20 (Sat)</summary>
+<ul>
+  <li>프론트앤드 : 디자인에 대한 상의 후 학습</li>
+  <li>백엔드 : API작성 및 mongoDB 학습</li>
+</ul>
+</details>
+
+<details>
+<summary>0️⃣5️⃣ 2021-02-21 (Sun)</summary>
+<ul>
+  <li>프론트앤드 : 디자인에 대한 상의 후 학습</li>
+  <li>백엔드 : API작성 및 mongoDB 학습</li>
+</ul>
+</details>
