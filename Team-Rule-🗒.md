@@ -12,9 +12,10 @@
 <br>
 
 # 커밋 🗒
-- 추후에 결정할 예정
-- ex) [feat] login-oauth
-- tags : [fix] [refactor] [test] [docs] [merge]
+- [feat] 기능구현 시
+- [fix] 수정 시
+- [refactor] 코드리뷰 후 리펙토링 시
+- [aws] 배포 시
 
 <br>
 
