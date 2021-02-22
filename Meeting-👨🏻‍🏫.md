@@ -75,3 +75,32 @@
   <li>백엔드 : API작성 및 mongoDB 학습</li>
 </ul>
 </details>
+
+<details>
+<summary>0️⃣6️⃣ 2021-02-22 (Mon)</summary>
+<ul>
+  <li> 회의 내용
+    <ul>
+      <li>홈페이지 메인 페이지의 전반적인 분위기 논의 : 분위기있고 차분한 명도가 낮은 계열의 컬러사용</li>
+      <li>커밋 메시지 규칙 설정 : [feat], [fix], [refactor], [aws]</li>
+      <li>백엔드 오늘이나 내일 중으로 배포 시도 -> S3, ec2는 배포한 상태이며, rds 같은 경우엔 mongoDB를 사용할 예정으로 rds가 아닌 alts사용 방법을 고려중</li>
+      <li>API 검토
+        <ul>
+          <li> 
+            Logout, My Schedule Information -> 경로 파라미터로 nickname을 가져오고 있는데 인증과정에서 경로 파라미터를 사용할 필요가 없다고 판단될 경우에 경로 파라미터를 생략할 예정 
+          </li>
+          <li>My Information -> Response에서 비밀번호 생략</li>
+          <li>
+            Signup -> mongoDB에서 mysql처럼 id를 받아오는게 아니라서 임시적으로 경로 파라미터를 nickname을 설정해 주었으나 만약 특정 id를 받아 올 수 있을 경우에 id로 변동할 예정
+          </li>
+          <li>Main Hashtag -> 좋아요를 많이 받아온 순으로 4-5개 불러오는 Main like로 변경</li>  
+          <li>
+            Save -> Request가 현재 1개를 기준으로 작성된 상태라 스케줄을 여러 개 받아올 경우엔 에러 발생이 예상되므로 객체나 배열형식으로 받아오는 방법을 생각해봐야함
+          </li>
+          <li>User Avartar -> 불필요한 API로 삭제될 수 있음</li>    
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
