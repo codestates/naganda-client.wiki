@@ -10,3 +10,4 @@
   - [Wire Frame 🗂](https://github.com/codestates/naganda-client/wiki/Wire-Frame-%F0%9F%97%82)
   - [Flow Chart 😸](https://github.com/codestates/naganda-client/wiki/Flow-Chart-%F0%9F%98%B8)
   - [API 📖](https://github.com/codestates/naganda-client/wiki/API-%F0%9F%93%96)
+  - [Schema](https://github.com/codestates/naganda-client/wiki/Schema)
