@@ -94,4 +94,9 @@ https://zoomin-center.gitbook.io/naganda/
 * Request: scheduleId (Path Parameter), Authorization (Header), best, worst
 * Response : best, worst
 
+### like <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
+`/schedule/like/:scheduleId`
+* Request: scheduleId (Path Parameter), Authorization (Header), like
+* Response : message
+
 <br>
