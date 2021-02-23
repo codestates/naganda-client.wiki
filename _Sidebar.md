@@ -11,4 +11,4 @@
   - [Flow Chart 😸](https://github.com/codestates/naganda-client/wiki/Flow-Chart-%F0%9F%98%B8)
   - [API 📖](https://github.com/codestates/naganda-client/wiki/API-%F0%9F%93%96)
   - [Schema](https://github.com/codestates/naganda-client/wiki/Schema)
-  - [UI Design 🖍]()
+  - [UI Design 🖍](https://github.com/codestates/naganda-client/wiki/UI-Design-%F0%9F%96%8D)
