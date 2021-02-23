@@ -1,1 +1,1 @@
-![](file:///home/db/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/Group%202%20(1).png)
+![Group 2 (1)](https://user-images.githubusercontent.com/54801463/108797498-a8c30d00-75ce-11eb-80c6-f8987dcd1fa8.png)
