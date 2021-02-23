@@ -24,6 +24,6 @@
 <br><br>
 
 # SearchResults Page
-<img width=1000 src="https://user-images.githubusercontent.com/69143207/108855568-7ea03800-762c-11eb-8680-825a1e821210.png">
+<img width=600 src="https://user-images.githubusercontent.com/69143207/108855568-7ea03800-762c-11eb-8680-825a1e821210.png">
 
 <br><br>
