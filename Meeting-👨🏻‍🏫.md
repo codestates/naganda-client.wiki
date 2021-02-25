@@ -206,14 +206,14 @@
       <li>2주차 회고작성 및 회고에 대한 리뷰 작성</li>
       <li>프론트엔드
         <ul>
-          <li>정광묵님 - 로그인 css 구현</li>
-          <li>이정환님 - 검색결과페이지 css 구현, 스케줄 페이지 css 구현</li>
+          <li>정광묵님 - 반응형에 대해서 전반적인 내용 조사후 믹스인이라는 것을 통해 반응형 웹을 만들예정</li>
+          <li>이정환님 - 검색결과페이지 css 구현중 그리드를 적용하는것에 어려움을 겪었으나 추후에 잘 활용할 예정</li>
         </ul>
       </li>
       <li>백엔드 : 전날에 진행한것 이어서 API 작성 예정
         <ul>
-          <li>박단비님 - search API 구현</li>
-          <li>박수현님 - signup API 구현</li>
+          <li>박단비님 - search API 구현완료후 bookmark API 구현중</li>
+          <li>박수현님 - signup API, oneSchedule API 구현 완료 후 modify API 구현 예정</li>
         </ul>
       </li>
     </ul>
