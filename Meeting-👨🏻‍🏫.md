@@ -122,12 +122,100 @@
       <li>스페줄 페이지에서 그리드부분 기능이 필수적이기 때문에 추가적인 학습 필요</li>
       <li>스케줄의 상단부분(썸네일) 상의후 변경</li>
       <li>기존에 로그인페이지가 모달창으로 구상되었으나 페이지로 변경하고 전반적인 디자인 변경</li>
+      <li>백엔드는 모듈화 및 esLint 설치 완료</li>
     </ul>
   </li>
   <li> 그외
     <ul>
-      <li>프론트엔드 : 가급적이면 오늘 중으로 피그마로 전반적인 디자인 다 구현할 예정</li>
-      <li>백엔드 : 오늘 중으로 기능구현에 본격 들어갈 예정</li>
+      <li>프론트엔드 
+        <ul>
+          <li>피그마 전반적인 디자인 구상 완료</li>
+          <li>반응형 웹은 추후 시간이 남았을 경우에 작성할 예정</li>
+        </ul>
+      </li>
+      <li>백엔드
+        <ul>
+          <li>mongoDB 스키마 작성 중...</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<br>
+
+<details>
+<summary>0️⃣8️⃣ 2021-02-24 (Wed)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>wiki 업데이트 완료</li>
+          <li>마크업과 css진행중</li>
+        </ul>
+      </li>
+      <li> 백엔드
+        <ul>
+          <li>mongoose에 대한 학습</li>
+          <li>Gitbook에 작성한 API 검토후 내용 보강</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드 : 각 파트에 맞춰서 css 진행
+        <ul>
+          <li>정광묵님 - 랜딩페이지 css 구현</li>
+          <li>이정환님 - 회원가입 css 구현</li>
+        </ul>
+      </li>
+      <li>백엔드 : 오전에 스키마작성 완료 후 오후에 기능구현
+        <ul>
+          <li>박단비님 - top4 API 구현 완료 후 search API 구현</li>
+          <li>박수현님 - signup API 구현</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary>0️⃣9️⃣ 2021-02-25 (Thu)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>각자 진행하고자 했던 페이지 css 구현 완료</li>
+        </ul>
+      </li>
+      <li> 백엔드
+        <ul>
+          <li>박단비님 - search API 구현중</li>
+          <li>박수현님 - 전날 발생했던 에러 처리 후 signup API 구현중</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>2주차 회고작성 및 회고에 대한 리뷰 작성</li>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님 - 로그인 css 구현</li>
+          <li>이정환님 - 검색결과페이지 css 구현, 스케줄 페이지 css 구현</li>
+        </ul>
+      </li>
+      <li>백엔드 : 전날에 진행한것 이어서 API 작성 예정
+        <ul>
+          <li>박단비님 - search API 구현</li>
+          <li>박수현님 - signup API 구현</li>
+        </ul>
+      </li>
     </ul>
   </li>
 </ul>
