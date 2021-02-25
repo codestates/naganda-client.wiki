@@ -99,4 +99,9 @@ https://zoomin-center.gitbook.io/naganda/
 * Request: scheduleId (Path Parameter), Authorization (Header), like
 * Response : message
 
+### One Schedule Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
+`/schedules/:scheduleId`
+* Request : scheduleId (Path Parameter)
+* Response : schedule information
+
 <br>
