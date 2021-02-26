@@ -220,3 +220,41 @@
   </li>
 </ul>
 </details>
+
+<details>
+<summary>1️⃣0️⃣ 2021-02-26 (Fri)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>이정환님 - 검색결과 페이지에 데이터들의 글 간격을 유지하도록 구현</li>
+          <li>정광묵님 - 랜더링페이지에 전반적인 화면에 이벤트를 업데이트함</li>
+        </ul>
+      </li>
+      <li> 백엔드
+        <ul>
+          <li>박단비님 - bookmark API 구현, 좋아요/싫어요 API 구현중 스키마에 대한 오류로 생각할 가짐</li>
+          <li>박수현님 - modify API 구현, save API 작성중 토큰에 대한 값은 배제한 상태로 구현</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님 - 로그인 페이지 구현 예정</li>
+          <li>이정환님 - 검색결과 페이지를 확대/축소 과정에서 뭉개지는 느낌을 해소하고자 함</li>
+        </ul>
+      </li>
+      <li>백엔드
+        <ul>
+          <li>박단비님 - 좋아요/싫어요 API에 스키마 변경후 구현, mySchedule API, myInformationUpdate API, myScheduleRemove API 구현 예정</li>
+          <li>박수현님 - logout API, myInformation API, unregister API 구현 예정</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
