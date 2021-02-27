@@ -210,7 +210,7 @@
           <li>이정환님 - 검색결과페이지 css 구현중 그리드를 적용하는것에 어려움을 겪었으나 추후에 잘 활용할 예정</li>
         </ul>
       </li>
-      <li>백엔드 : 전날에 진행한것 이어서 API 작성 예정
+      <li>백엔드 : 전날에 진행한것 이어서 API 작성
         <ul>
           <li>박단비님 - search API 구현완료후 bookmark API 구현중</li>
           <li>박수현님 - signup API, oneSchedule API 구현 완료 후 modify API 구현 예정</li>
@@ -242,19 +242,35 @@
   </li>
   <li> 회의 내용
     <ul>
-      <li>프론트엔드
+      <li>프론트엔드 : 스케줄러와 마이페이지 css를 주말내에 완료할 예정
         <ul>
-          <li>정광묵님 - 로그인 페이지 구현 예정</li>
-          <li>이정환님 - 검색결과 페이지를 확대/축소 과정에서 뭉개지는 느낌을 해소하고자 함</li>
+          <li>정광묵님 - 전반적인 로그인 css 구현</li>
+          <li>이정환님 - 그리드에 대한 전반적인 구현 및 메뉴바 설정</li>
         </ul>
       </li>
-      <li>백엔드
+      <li>백엔드 : 각자 맡은 API 작성
         <ul>
-          <li>박단비님 - 좋아요/싫어요 API에 스키마 변경후 구현, mySchedule API, myInformationUpdate API, myScheduleRemove API 구현 예정</li>
-          <li>박수현님 - logout API, myInformation API, unregister API 구현 예정</li>
+          <li>박단비님 - 좋아요/싫어요 API, myScheduleInfo API 구현 완료, 회원정보 수정 API 구현 예정</li>
+          <li>박수현님 - 좋아요/싫어요 API, myInformation API 구현 완료, unregister API, guestLogout API 구현 예정</li>
         </ul>
       </li>
     </ul>
   </li>
+</ul>
+</details>
+
+<details>
+<summary>1️⃣1️⃣ 2021-02-27 (Sat)</summary>
+<ul>
+  <li>프론트앤드 : 전반적인 css 디자인 다듬기</li>
+  <li>백엔드 : 각자 맡은 API 작성 완료후 multer, social login, jwt 학습</li>
+</ul>
+</details>
+
+<details>
+<summary>1️⃣2️⃣ 2021-02-28 (Sun)</summary>
+<ul>
+  <li>프론트앤드 : 전반적인 css 디자인 다듬기</li>
+  <li>백엔드 : 각자 맡은 API 작성 완료후 multer, social login, jwt 학습</li>
 </ul>
 </details>
