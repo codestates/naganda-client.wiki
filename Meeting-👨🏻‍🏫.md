@@ -274,3 +274,43 @@
   <li>백엔드 : 각자 맡은 API 작성 완료후 multer, social login, jwt 학습</li>
 </ul>
 </details>
+
+<details>
+<summary>1️⃣3️⃣ 2021-03-01 (Mon)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>이정환님 - 스케줄러 css 작업 진행중</li>
+          <li>정광묵님 - 맡은 파트 css 구현 완료</li>
+        </ul>
+      </li>
+      <li> 백엔드 : 맡은 API 구현 완료, multer, social login, jwt 학습</li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님
+            <ol>
+              <li>마이페이지 회원정보 가운데 정렬보단 한쪽으로 정렬하는 것이 깔끔한 디자인이 될 듯</li>
+              <li>마이페이지 스케줄 목록에 x버튼 추가할 예정</li>
+              <li>마이페이지 수정하기 버튼을 한개만 할 것인지 여러개 할 것인지 고려해보도록 할 예정</li>
+              <li>마이페이지 login, signup 버튼 대신 logout으로 변경적용</li>
+            </ol>
+          </li>
+          <li>이정환님 - 스케줄러 css파트 작업진행 (레이아웃 구성 및 피드백 반영)</li>
+        </ul>
+      </li>
+      <li>백엔드
+        <ol>
+          <li>multer 적용하기</li>
+          <li>multer에서 이미지와 특정 정보를 동시에 보낼때 클라이언트로 부터 어떠한 형식으로 받을지에 대해서 프론트엔드 팀원분들과 상의후에 결정할 예정</li>
+        </ol>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
