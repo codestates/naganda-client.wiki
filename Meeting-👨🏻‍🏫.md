@@ -393,3 +393,108 @@
   </li>
 </ul>
 </details>
+
+<details>
+<summary>1️⃣6️⃣ 2021-03-04 (Thu)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>이정환님 - 트렐로 관련 기능에 대한 학습</li>
+          <li>정광묵님 - 게스트 로그아웃 구현, 내정보 불러오는 중 500에러 발생으로 구현 멈춤</li>
+        </ul>
+      </li>
+      <li> 백엔드 : accessToken과 refreshToken에 대한 내용 학습</li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님
+            <ul>
+              <li>myInformation에서 발생한 500에러 원인 파악후 문제 해결</li>
+              <li>유저로그아웃, 게스트 로그아웃, 내정보 가져오기 구현완료</li>
+              <li>저녁에 토큰을 생성및 삭제하는 과정을 구현을 완료할 예정</li>
+            </ul>
+          </li>
+          <li>이정환님
+            <ul>
+              <li>트렐로 관련 내용 전반적으로 학습 완료</li>
+              <li>저녁에 검색결과 페이지를 리액트로 구현할 예정</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li>백엔드
+        <ul>
+          <li>accessToken과 refreshToken에 관련된 코드 구현완료</li>
+          <li>프론트엔드 팀원분들과 리액트에 대한 내용 검토</li>
+          <li>내일부터 배포를 시도해 볼 예정</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary>1️⃣7️⃣ 2021-03-05 (Fri)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>이정환님 - 팀원과 함께 css 구현한 페이지 리액트에 접목시킴</li>
+          <li>정광묵님 - 팀원과 함께 css 구현한 페이지 리액트에 접목시킴, 카카오 로그인 구현에 어려움 발생</li>
+        </ul>
+      </li>
+      <li> 백엔드
+        <ul>
+          <li>박단비님 - https사용 설정 방법에 대해서 학습</li>
+          <li>박수현님 - route53에 대한 내용 학습 및 영상 참고, logout과 unregister에 대한 문법오류 해결</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님
+            <ul>
+              <li>카카오 로그인 구현 완료</li>
+              <li>저녁에 마이페이지 정보를 수정하는 것을 구현할 예정</li>
+            </ul>
+          </li>
+          <li>이정환님 - 이사준비로 불참</li>
+        </ul>
+      </li>
+      <li>백엔드
+        <ul>
+          <li>https 구현 완료</li>
+          <li>ec2 서버 재설정</li>
+          <li>주말에 조금 배포를 시도할 예정</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary>1️⃣8️⃣ 2021-03-06 (Sat)</summary>
+<ul>
+  <li>프론트앤드 : 작성한 페이지 리액트에 녹이기</li>
+  <li>백엔드 : 초기배포시도</li>
+</ul>
+</details>
+
+<details>
+<summary>1️⃣9️⃣ 2021-03-07 (Sun)</summary>
+<ul>
+  <li>프론트앤드 : 작성한 페이지 리액트에 녹이기</li>
+  <li>백엔드 : 초기배포시도</li>
+</ul>
+</details>
