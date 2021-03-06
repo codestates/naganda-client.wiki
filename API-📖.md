@@ -7,51 +7,51 @@ https://zoomin-center.gitbook.io/naganda/
 ### Login <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/users/login`
 * Request : email, password
-* Response : token, message
+* Response : accessToken, refreshToken(Header), message
 
 ### Social Login (kakao) <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/kakao/login`
-* Request : Authorization code
-* Response : accessToken
+`/users/kakao`
+* Request : authorizationCode
+* Response : accessToken, message
 
 ### Guest Login <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/guests/login`
+`/users/guest`
 * Request : .
-* Response : token
+* Response :accessToken, refreshToken(Header), message
 <br>
 
 ***
 
 # Mypage
 
-### Logout <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/users/logout/:nickname`
-* Request : nickname(Path Parameter), Authorization(Header)
-* Response : token(null), message
+### Logout <img src="https://img.shields.io/badge/DELETE-red?style=flat">
+`/users/logout`
+* Request : Authorization(Header)
+* Response : email, message
 
 ### My Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/users/:nickname`
-* Request : nickname (Path Parameter), Authorization(Header)
+`/users/myinfo`
+* Request : Authorization(Header)
 * Response : avatar, nickname, email
 
 ### My Schedule Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/users/schedules/:nickname`
-* Request : nickname (Path Parameter), Authorization(Header)
+`/users/schedules`
+* Request : Authorization(Header)
 * Response : myScheduleList
 
 ### Modify My Information <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat">
-`/users/updateUserInfo/:nickname`
-* Request: nickname (Path Parameter), Authorization (Header), avatar, nickname, email, password
+`/users/updateUserInfo`
+* Request: Authorization (Header), avatar(File), nickname, email, password
 * Response : message
 
 ### Unregister User <img src="https://img.shields.io/badge/DELETE-red?style=flat">
-`/users/delete/:nickname`
-* Request: nickname (Path Parameter), Authorization (Header)
+`/users/delete`
+* Request: Authorization (Header)
 * Response : message
 
 ### Remove My Schedule <img src="https://img.shields.io/badge/DELETE-red?style=flat">
-`/users/removeSchedules/:id`
-* Request: id (Path Parameter), Authorization (Header)
+`/users/removeSchedules/:scheduleid`
+* Request: sheduleid (Path Parameter), Authorization (Header)
 * Response : message
 <br>
 
@@ -62,7 +62,7 @@ https://zoomin-center.gitbook.io/naganda/
 ### Signup <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/users/signup`
 * Request: nickname, email, password
-* Response : id, nickname, email
+* Response : id, nickname, email, message
 
 ### Main Like <img src="https://img.shields.io/badge/GET-blue?style=flat">
 `/main/top4`
@@ -81,10 +81,10 @@ https://zoomin-center.gitbook.io/naganda/
 
 ### Save <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/schedule/save`
-* Request: Authorization (Header), thumbnail, scheduleTitle, hashtag, detailTitle, comment, time, place (추후에 변경될 가능성 있음)
+* Request: Authorization (Header), thumbnail, scheduleTitle, hashtag, scheduleTitle, detail, time, place
 * Response : id
 
-### Modify <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat">
+### Modify <img src="https://img.shields.io/badge/PUT-orange?style=flat">
 `/schedule/modify/:scheduleId`
 * Request: scheduleId (Path Parameter), Authorization (Header), thumbnail, scheduleTitle, hashtag, detailTitle, comment, time, place (추후에 변경될 가능성 있음)
 * Response : id
@@ -92,15 +92,15 @@ https://zoomin-center.gitbook.io/naganda/
 ### Best And Worst <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat">
 `/schedule/bestworst/:scheduleId`
 * Request: scheduleId (Path Parameter), Authorization (Header), best, worst
-* Response : best, worst
+* Response : message
 
-### like <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/schedule/like/:scheduleId`
-* Request: scheduleId (Path Parameter), Authorization (Header), like
+### Book Mark <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
+`/schedule/bookmark/:scheduleId`
+* Request: scheduleId (Path Parameter), Authorization (Header), bookmark
 * Response : message
 
 ### One Schedule Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/schedules/:scheduleId`
+`/schedule/:scheduleId`
 * Request : scheduleId (Path Parameter)
 * Response : schedule information
 
