@@ -498,3 +498,74 @@
   <li>백엔드 : 초기배포시도</li>
 </ul>
 </details>
+
+<details>
+<summary>2️⃣0️⃣ 2021-03-08 (Mon)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>이정환님 - 스케줄 페이지 구현을 위해 강의를 시청후 학습하는 시간을 가짐</li>
+          <li>정광묵님
+            <ol>
+              <li>비회원 mypage 접근시 모달창 (pop-up component) 제작</li>
+              <li>match.params, query-string 을 이용한 mypage 접속 시 URL 쿼리 세팅</li>
+              <li>회원정보 (닉네임, 이메일, PW) 수정 모달창 제작</li>
+              <li>회원탈퇴 모달창 제작</li>
+              <li>회원탈퇴기능 구현 완료 (500 Error)</li>
+              <li>회원정보 수정기능 구현 완료</li>
+            </ol>
+          </li>
+        </ul>
+      </li>
+      <li> 백엔드 : 아틀라스를 통해 mongoDB 연결 확인</li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님
+            <ol>
+              <li>multer를 사용해 아바타 업로드구현</li>
+              <li>마이페이지 코드 간결하게 재 구성</li>
+            </ol>
+          </li>
+          <li>이정환님 - search 페이지 리액트화 및 mongoDB 연결</li>
+        </ul>
+      </li>
+      <li>백엔드 : S3에 대한 업로드 문제 헬프데스크에 질문 요청 후 문제 해결
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary>2️⃣1️⃣ 2021-03-09 (Tue)</summary>
+<ul>
+  <li> 전날 진행상황
+    <ul>
+      <li>프론트 엔드
+        <ul>
+          <li>이정환님 - search페이지의 값 하나를 누를때 해당 페이지로 이동할 수 있도록 모달창으로 들어갈 수 있도록 설정</li>
+          <li>정광묵님 - 마이페이지 css 수정, 랜딩페이지 화면크기에 맞게 new schedule 버튼 생략가능 설정</li>
+        </ul>
+      </li>
+      <li> 백엔드 : http/https 구현 방법에 대한 학습</li>
+    </ul>
+  </li>
+  <li> 회의 내용
+    <ul>
+      <li>프론트엔드
+        <ul>
+          <li>정광묵님 - 스케줄 페이지 디자인 내일까지 작성할 예정</li>
+          <li>이정환님 - search 페이지에 대한 약간의 피드백 반영 및 추후에 팀원과 대화를 통해 작성할 예정</li>
+        </ul>
+      </li>
+      <li>백엔드 : http에 대한 연결은 잘 진행되지만 https는 아직 해결하지 못한 상태</li>
+    </ul>
+  </li>
+</ul>
+</details>
