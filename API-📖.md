@@ -8,6 +8,7 @@ https://zoomin-center.gitbook.io/naganda/
 `/users/login`
 * Request : email, password
 * Response : accessToken, refreshToken(Header), message
+<img width=530 src="https://lh3.googleusercontent.com/HxBjfYLHHTWipXW4ZiscTZZ473ZTSi-O6WtY8DTqyQz3s45p8ddPevOzr-ULwXlXo56sFabcdXglHekySjCqDJmCAOdZI1AHPmJyM_H9WuiBa7LkL360OJ-B_Nf8W_wjLabymYKrUHk">
 
 ### Social Login (kakao) <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/users/kakao`
