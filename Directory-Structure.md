@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/67185299/105071422-ead8ca80-5ac7-11eb-975e-73b9206a9f19.png)
+
 ### Frontend
 - components : 리액트의 컴포넌트들을 관리하기 위한 폴더
 - containers : 폼, 카드 등 상자 안에 형식을 갖추고 있는 컴포넌트들을 관리하기 위한 폴더
