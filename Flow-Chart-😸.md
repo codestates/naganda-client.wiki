@@ -2,7 +2,7 @@
 
 # Frontend
 <a href="https://miro.com/app/board/o9J_lT9lN40=/" target="_blank">
-  <img src="https://user-images.githubusercontent.com/65241463/108531904-95881700-731a-11eb-89ca-95f14ab57f32.gif">
+  <img src="https://user-images.githubusercontent.com/65241463/110815346-b3b7b600-82cd-11eb-8688-8501e20ffe15.gif">
 </a>
 
 <br>
