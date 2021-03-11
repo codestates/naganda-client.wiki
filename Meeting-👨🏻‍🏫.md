@@ -1,15 +1,22 @@
+### 1주차 | 2월 17일 - 2월 23일
 <details>
-<summary>0️⃣1️⃣ 2021-02-17 (Wed)</summary>
+<summary>0️⃣1️⃣ 02월 17일(Wed) - 팀명 결정 및 포지션 선정</summary>
+<h2>2월 17일 회의기록</h2>
 <ul>
-  <li> 회의 내용
+  <li> <b>회의 내용</b>
     <ul>
-      <li>팀 이름 선정 : Zoom In Center (주민센터)</li>
-      <li>팀장 선정 : 박단비 님</li>
+      <li><b>팀 이름 선정</b> : Zoom In Center (주민센터)</li>
+      <li><b>팀장 선정</b> : 박단비 님</li>
       <li>프로젝트 주제선정에 대한 논의 (아직미정)</li>
-      <li>포지션 결정 : <br> 프론트 ) 이정환, 정광묵 <br> 백엔드 ) 박단비, 박수현</li>
+      <li><b>포지션 결정</b>
+        <ul>
+          <li>Frontend : 이정환님, 정광묵님</li>
+          <li>Backend : 박단비님, 박수현님</li>
+        </ul>
+      </li>
     </ul>
-  </li>
-  <li> 그외
+  </li> <br>
+  <li> <b>계획</b>
     <ul>
       <li>Eslint 사용에 필요한 옵션에 대하여 2-3가지 정도 생각해 오기</li>
       <li>프로젝트 주제관련 아이디어에 대해 생각해 올 것</li>
@@ -20,17 +27,18 @@
 </details>
 
 <details>
-<summary>0️⃣2️⃣ 2021-02-18 (Thu)</summary>
+<summary>0️⃣2️⃣ 02월 18일(Thu) - 프로젝트 주제 선정</summary>
+<h2>2월 18일 회의기록</h2>
 <ul>
-  <li> 회의 내용
+  <li> <b>회의 내용</b>
     <ul>
-      <li>프로젝트 주제선정 : 국내여행을 기준으로 하루여행을 계획하는 웹</li>
-      <li>프로젝트 이름선정 : 나간다(나도간다)</li>
+      <li><b>프로젝트 주제선정</b> : 국내여행을 기준으로 하루여행을 계획하는 웹</li>
+      <li><b>프로젝트 이름선정</b> : 나간다(나도간다)</li>
       <li>Bare minimum, Advanced, Nightmare별 기능설계</li>
       <li>Wire Prame 작성 (미완성)</li>
     </ul>
-  </li>
-  <li> 그외
+  </li> <br>
+  <li> <b>계획</b>
     <ul>
       <li>웹 로고 구상해오기</li>
     </ul>
@@ -39,17 +47,18 @@
 </details>
 
 <details>
-<summary>0️⃣3️⃣ 2021-02-19 (Fri)</summary>
+<summary>0️⃣3️⃣ 02월 19일(Fri) - 플로우차트 스케치 및 API 작성</summary>
+<h2>2월 19일 회의기록</h2>
 <ul>
-  <li> 회의 내용
+  <li> <b>회의 내용</b>
     <ul>
       <li>프로젝트 로고 확정</li>
       <li>플로우 차트 작성 완료</li>
       <li>스키마 가확정</li>
-      <li>Gitbook API 작성 및 공유 진행함(백엔드)</li>
+      <li>Gitbook API 작성</li>
     </ul>
-  </li>
-  <li> 그외
+  </li> <br>
+  <li> <b>계획</b>
     <ul>
       <li>Node Version : v14.15.5 로 통일</li>
       <li>프론트, 백엔드 에서 사용할 기술스택 체크할 것</li>
@@ -61,7 +70,8 @@
 </details>
 
 <details>
-<summary>0️⃣4️⃣ 2021-02-20 (Sat)</summary>
+<summary>0️⃣4️⃣ 02월 20일(Sat) - 각 파트별 스택 학습</summary>
+<h2>2월 20일 기록</h2>
 <ul>
   <li>프론트앤드 : 디자인에 대한 상의 후 학습</li>
   <li>백엔드 : API작성 및 mongoDB 학습</li>
@@ -69,7 +79,8 @@
 </details>
 
 <details>
-<summary>0️⃣5️⃣ 2021-02-21 (Sun)</summary>
+<summary>0️⃣5️⃣ 02월 21일(Sun) - 각 파트별 스택 학습</summary>
+<h2>2월 21일 기록</h2>
 <ul>
   <li>프론트앤드 : 디자인에 대한 상의 후 학습</li>
   <li>백엔드 : API작성 및 mongoDB 학습</li>
@@ -77,38 +88,36 @@
 </details>
 
 <details>
-<summary>0️⃣6️⃣ 2021-02-22 (Mon)</summary>
+<summary>0️⃣6️⃣ 02월 22일(Mon) - API 검토 및 팀룰 결정</summary>
+<h2>2월 22일 회의기록</h2>
 <ul>
-  <li> 회의 내용
+  <li> <b>회의 내용</b>
     <ul>
       <li>홈페이지 메인 페이지의 전반적인 분위기 논의 : 분위기있고 차분한 명도가 낮은 계열의 컬러사용</li>
       <li>커밋 메시지 규칙 설정 : [feat], [fix], [refactor], [aws]</li>
-      <li>백엔드 오늘이나 내일 중으로 배포 시도 -> S3, ec2는 배포한 상태이며, rds 같은 경우엔 mongoDB를 사용할 예정으로 rds가 아닌 alts사용 방법을 고려중</li>
-      <li>API 검토
-        <ul>
-          <li> 
-            Logout, My Schedule Information -> 경로 파라미터로 nickname을 가져오고 있는데 인증과정에서 경로 파라미터를 사용할 필요가 없다고 판단될 경우에 경로 파라미터를 생략할 예정 
-          </li>
-          <li>My Information -> Response에서 비밀번호 생략</li>
-          <li>
-            Signup -> mongoDB에서 mysql처럼 id를 받아오는게 아니라서 임시적으로 경로 파라미터를 nickname을 설정해 주었으나 만약 특정 id를 받아 올 수 있을 경우에 id로 변동할 예정
-          </li>
-          <li>Main Hashtag -> 좋아요를 많이 받아온 순으로 4-5개 불러오는 Main like로 변경</li>  
-          <li>
-            Save -> Request가 현재 1개를 기준으로 작성된 상태라 스케줄을 여러 개 받아올 경우엔 에러 발생이 예상되므로 객체나 배열형식으로 받아오는 방법을 생각해봐야함
-          </li>
-          <li>User Avartar -> 불필요한 API로 삭제될 수 있음</li>    
-        </ul>
-      </li>
+      <li>RDS를 제외한 초기배포 완료</li> <br>
     </ul>
+  <li> <b>API 검토</b>
+    <ul>
+    <li><b>Logout, My Schedule Information</b> <br> 현재는 경로파라미터를 가져오고 있는 상태. <br> 추후에 인증과정을 거치면서 경로파라미터를 삭제할 예정</li> <br>
+    <li><b>My Information</b> <br> 응답시 비밀번호 생략하기</li> <br>
+    <li><b>Signup</b> <br> mongoDb에서 mysql처럼 id를 받아오는 것이 아니라서 임시적으로 경로 파라미터를 nickname으로 설정해 준 상태. <br> 만약 특정 id를 받아올 수 있는 상태일 경우 경로파라미터를 변경할 예정</li> <br>
+    <li><b>Main Hashtag</b> <br> 좋아요를 받이 받아온 순으로 데이터를 불러오는 API로 재 선정</li> <br>
+    <li><b>Save</b> <br> 요청으로 받아오는 상태가 데이터가 1개가 들어왔을때만 가능한 코드로 구현이 되어있는 상태. <br> 스케줄을 여러 개 받아올때의 경우도 생각해 볼 것</li> <br>
+    <li><b>User Avartar</b> <br> 불필요한 API로 삭제할 필요가 있음.</li>
+    </ul>
+  </li>
+  </li> <br>
+  <li><b>계획</b>
+    <ul><li><b>Backend</b> - mongoDB Atlas 조사</li></ul>
   </li>
 </ul>
 </details>
 
 <details>
-<summary>0️⃣7️⃣ 2021-02-23 (Tue)</summary>
+<summary>0️⃣7️⃣ 02월 23일(Tue) - (F) Figma Design / (B) 모듈화 및 스키마 작성</summary>
 <ul>
-  <li> 전날 각자 진행상황
+  <li> <b>전날 진행상황</b>
     <ul>
       <li>박단비 : mongoDB와 mongoose에 대한 학습</li>
       <li>박수현 : multer에 대한 학습 및 정보 탐색</li>
@@ -116,26 +125,26 @@
       <li>이정환 : 회원가입 페이지 부분 피그마로 전반적인 디자인 구상</li>
     </ul>
   </li>
-  <li> 회의 내용
+  <li> <b>회의 내용</b>
     <ul>
-      <li>스케줄 페이지에서 북마크기능 추가로 Dadabase에 추가 결정</li>
-      <li>스페줄 페이지에서 그리드부분 기능이 필수적이기 때문에 추가적인 학습 필요</li>
+      <li>스케줄 페이지에서 북마크기능 추가로 Database에 추가하기로 결정</li>
+      <li>스케줄 페이지에서 그리드부분 기능이 필수적이기 때문에 추가적인 학습 필요</li>
       <li>스케줄의 상단부분(썸네일) 상의후 변경</li>
       <li>기존에 로그인페이지가 모달창으로 구상되었으나 페이지로 변경하고 전반적인 디자인 변경</li>
-      <li>백엔드는 모듈화 및 esLint 설치 완료</li>
+      <li>백엔드 파트 모듈화 및 esLint 설치 완료</li>
     </ul>
   </li>
-  <li> 그외
+  <li> <b>계획</b>
     <ul>
-      <li>프론트엔드 
+      <li><b>프론트엔드</b>
         <ul>
           <li>피그마 전반적인 디자인 구상 완료</li>
           <li>반응형 웹은 추후 시간이 남았을 경우에 작성할 예정</li>
         </ul>
       </li>
-      <li>백엔드
+      <li> <b>백엔드</b>
         <ul>
-          <li>mongoDB 스키마 작성 중...</li>
+          <li>mongoDB 스키마 작성 </li>
         </ul>
       </li>
     </ul>
