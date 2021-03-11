@@ -3,7 +3,7 @@
 <details>
 <summary>Work Log | 박단비</summary>
 <ul>
-<li><a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=plastic&logo=Github"></a></li>
+<li><a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=flat&logo=github" style="height : auto; margin-left : 10px; margin-right : 10px;"></a> <a href="https://velog.io/@risha939"><img src="https://img.shields.io/badge/Blog-risha939-orange?logo=Blogger"></a></li>
   <li><strong>Position</strong> : Back-End</li>
   <li><strong>Stack</strong> : nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas, AWS-EC2, AWS-S3, AWS-CloudFront, AWS-Route 53, AWS-Certificate Manager  </li>
 <li>
