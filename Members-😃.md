@@ -6,12 +6,25 @@
 <li><a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=plastic&logo=Github"></a></li>
   <li><strong>Position</strong> : Back-End</li>
   <li><strong>Stack</strong> : nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas, AWS-EC2, AWS-S3, AWS-CloudFront, AWS-Route 53, AWS-Certificate Manager  </li>
+<li>
+<span><strong>Stack</strong></span>
+    <ul>
+      <li>
+        nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas
+      </li>
+<li>
+        AWS : EC2, S3, CloudFront, Route 53, Certificate Manager
+      </li>
+</ul>
+</li>
   <li>
 <span><strong>Contributions</strong></span>
     <ul>
       <li>
         <strong>sample</strong>
       </li>
+</ul>
+</li>
 </details>
 
 <br>
