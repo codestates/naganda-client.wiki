@@ -12,4 +12,4 @@
   - [API 📖](https://github.com/codestates/naganda-client/wiki/API-%F0%9F%93%96)
   - [Schema 📚](https://github.com/codestates/naganda-client/wiki/Schema-%F0%9F%93%9A)
   - [UI Design 🖍](https://github.com/codestates/naganda-client/wiki/UI-Design-%F0%9F%96%8D)
-  - [Directory Structure](https://github.com/codestates/naganda-client/wiki/Directory-Structure)
+  - [Directory Structure 🎓](https://github.com/codestates/naganda-client/wiki/Directory-Structure)
