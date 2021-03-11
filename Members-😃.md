@@ -20,9 +20,9 @@
   <li>
 <span><strong>Contributions</strong></span>
     <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<li><strong>sample</strong></li>
+<li><strong>sample</strong></li>
+<li><strong>sample</strong></li>
 </ul>
 </li>
 </details>
