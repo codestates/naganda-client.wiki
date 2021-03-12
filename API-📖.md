@@ -101,11 +101,19 @@
 # Schedule
 
 <details>
-<summary><strong>Save</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+<summary><strong>Save Head</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
 </details>
 <details>
-<summary><strong>Modify</strong> <img src="https://img.shields.io/badge/PUT-orange?style=flat"></summary>
+<summary><strong>Save Body</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+
+</details>
+<details>
+<summary><strong>Modify Head</strong> <img src="https://img.shields.io/badge/PUT-orange?style=flat"></summary>
+
+</details>
+<details>
+<summary><strong>Modify Body</strong> <img src="https://img.shields.io/badge/PUT-orange?style=flat"></summary>
 
 </details>
 <details>
