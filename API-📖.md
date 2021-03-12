@@ -23,7 +23,7 @@
 ![Guest-res](https://user-images.githubusercontent.com/54801463/110894661-97eaf900-833b-11eb-840d-614b4b038839.png)
 </details>
 
-***
+<br>
 
 # Mypage
 
@@ -70,7 +70,7 @@
 ![removeSchedules-res](https://user-images.githubusercontent.com/54801463/110899797-139d7380-8345-11eb-9bd5-caa277ab10f8.png)
 </details>
 
-***
+<br>
 
 # Mainpage
 
@@ -96,7 +96,7 @@
 ![search-res](https://user-images.githubusercontent.com/54801463/110901727-1c437900-8348-11eb-8aaa-5fd00f53022d.png)
 </details>
 
-***
+<br>
 
 # Schedule
 
