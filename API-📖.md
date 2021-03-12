@@ -102,51 +102,37 @@
 
 <details>
 <summary><strong>Save Head</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
-<img src="https://www.figma.com/file/ifWWwEQ6VzFI6sBZZRsKNE/Untitled?node-id=107%3A3">
+<img src="https://user-images.githubusercontent.com/65241463/110906341-29179b00-834f-11eb-96b2-6fd5633e3cc7.png">
+<img src="https://user-images.githubusercontent.com/65241463/110906340-287f0480-834f-11eb-836b-233b5de63c1b.png">
 </details>
 <details>
 <summary><strong>Save Body</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
-
+![saveBody-req](https://user-images.githubusercontent.com/65241463/110906338-27e66e00-834f-11eb-973d-926f4df175fa.png)
+![saveBody-res](https://user-images.githubusercontent.com/65241463/110906339-287f0480-834f-11eb-909c-e4666a2775e8.png)
 </details>
 <details>
 <summary><strong>Modify Head</strong> <img src="https://img.shields.io/badge/PUT-orange?style=flat"></summary>
-
+![modifyHead-req](https://user-images.githubusercontent.com/65241463/110906332-261caa80-834f-11eb-9c59-a5c2538c7e5c.png)
+![modifyHead-res](https://user-images.githubusercontent.com/65241463/110906334-26b54100-834f-11eb-8c4f-04b42794528f.png)
 </details>
 <details>
 <summary><strong>Modify Body</strong> <img src="https://img.shields.io/badge/PUT-orange?style=flat"></summary>
-
+![modifyBody-req](https://user-images.githubusercontent.com/65241463/110906326-24eb7d80-834f-11eb-9d4d-44c559d86651.png)
+![modifyBody-res](https://user-images.githubusercontent.com/65241463/110906330-25841400-834f-11eb-8a67-03e4aa9f615c.png)
 </details>
 <details>
 <summary><strong>Best And Worst</strong> <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat"></summary>
-
+![bestworst-req](https://user-images.githubusercontent.com/65241463/110906313-2157f680-834f-11eb-9c08-6b3c187d25f4.png)
+![bestworst-res](https://user-images.githubusercontent.com/65241463/110906317-22892380-834f-11eb-987b-a5dc02a76ec2.png)
 </details>
 <details>
 <summary><strong>Book Mark</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
-
+![bookmark-req](https://user-images.githubusercontent.com/65241463/110906320-23ba5080-834f-11eb-931d-b3fe312d08df.png)
+![bookmark-res](https://user-images.githubusercontent.com/65241463/110906325-2452e700-834f-11eb-8553-2c40e0e24852.png)
 </details>
 <details>
 <summary><strong>One Schedule Information</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
-
+![oneSchedule-req](https://user-images.githubusercontent.com/65241463/110906335-274dd780-834f-11eb-8d41-f00bbf484159.png)
+![oneSchedule-res](https://user-images.githubusercontent.com/65241463/110906336-274dd780-834f-11eb-8a62-254da3b069d5.png)
 </details>
-
-`/schedule/save`
-* Request: Authorization (Header), thumbnail, scheduleTitle, hashtag, scheduleTitle, detail, time, place
-* Response : id
-
-`/schedule/modify/:scheduleId`
-* Request: scheduleId (Path Parameter), Authorization (Header), thumbnail, scheduleTitle, hashtag, detailTitle, comment, time, place (추후에 변경될 가능성 있음)
-* Response : id
-
-`/schedule/bestworst/:scheduleId`
-* Request: scheduleId (Path Parameter), Authorization (Header), best, worst
-* Response : message
-
-`/schedule/bookmark/:scheduleId`
-* Request: scheduleId (Path Parameter), Authorization (Header), bookmark
-* Response : message
-
-`/schedule/:scheduleId`
-* Request : scheduleId (Path Parameter)
-* Response : schedule information
-
 <br>
