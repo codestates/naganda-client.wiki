@@ -4,9 +4,9 @@
 <details>
 <summary><strong>Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
-![Login](https://user-images.githubusercontent.com/54801463/110890444-63733f00-8333-11eb-8bd4-86ca90254c12.png)
+![Login-req](https://user-images.githubusercontent.com/54801463/110892083-b5699400-8336-11eb-8745-294494127e62.png)
 
-![Response Box](https://user-images.githubusercontent.com/54801463/110882820-db3a6d00-8325-11eb-966f-43baf6ef3844.png)
+![Login-res](https://user-images.githubusercontent.com/54801463/110892036-9ec33d00-8336-11eb-92f1-8be198395fa9.png)
 </details>
 <details>
 <summary><strong>Social Login (kakao)</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
