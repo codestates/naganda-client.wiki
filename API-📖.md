@@ -75,59 +75,26 @@
 # Mainpage
 
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Signup</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+
+![signup-req](https://user-images.githubusercontent.com/54801463/110900901-d508b880-8346-11eb-9da8-80ea7980810e.png)
+
+![signup-res](https://user-images.githubusercontent.com/54801463/110900900-d4702200-8346-11eb-8101-e781242461ec.png)
 </details>
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Main Like</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
+
+![top4-req](https://user-images.githubusercontent.com/54801463/110901441-accd8980-8347-11eb-8958-a331f0c9dc83.png)
+
+![top4-res](https://user-images.githubusercontent.com/54801463/110901436-ac34f300-8347-11eb-8d16-bc34b9c8dddb.png)
 </details>
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Search</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
+
+![search-req](https://user-images.githubusercontent.com/54801463/110901728-1cdc0f80-8348-11eb-97a7-d5a7ea03edf5.png)
+
+![search-res](https://user-images.githubusercontent.com/54801463/110901727-1c437900-8348-11eb-8aaa-5fd00f53022d.png)
 </details>
-### Signup <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/users/signup`
-* Request: nickname, email, password
-* Response : id, nickname, email, message
-
-### Main Like <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/main/top4`
-* Request: .
-* Response : top4List
-
-### Search <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/main/search`
-* Request: hashtag
-* Response : searchResultList
-<br>
 
 ***
 
