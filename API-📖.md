@@ -1,10 +1,48 @@
-### API document link: 
-https://zoomin-center.gitbook.io/naganda/
-<br><br>
+<br>
 
 # Login
 
-### Login <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
+<details>
+<summary><strong>Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary><strong>Social Login (kakao)</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary><strong>Guest Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+
+
 `/users/login`
 * Request : email, password
 * Response : accessToken, refreshToken(Header), message
@@ -25,6 +63,84 @@ https://zoomin-center.gitbook.io/naganda/
 
 # Mypage
 
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
 ### Logout <img src="https://img.shields.io/badge/DELETE-red?style=flat">
 `/users/logout`
 * Request : Authorization(Header)
@@ -60,6 +176,45 @@ https://zoomin-center.gitbook.io/naganda/
 
 # Mainpage
 
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
 ### Signup <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/users/signup`
 * Request: nickname, email, password
@@ -80,6 +235,71 @@ https://zoomin-center.gitbook.io/naganda/
 
 # Schedule
 
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
+<details>
+<summary>바밤바</summary>
+<ul>
+<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack: .</li>
+  <li>
+<span>Contributions</span>
+    <ul>
+      <li>
+        <strong>sample</strong>
+      </li>
+</details>
 ### Save <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/schedule/save`
 * Request: Authorization (Header), thumbnail, scheduleTitle, hashtag, scheduleTitle, detail, time, place
