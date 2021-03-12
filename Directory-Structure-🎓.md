@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/67185299/105071422-ead8ca80-5ac7-11eb-975e-73b9206a9f19.png)
+![Directory](https://user-images.githubusercontent.com/54801463/110907547-e951b300-8350-11eb-95fa-e7ad4deb5ce7.png)
 
 ### Frontend
 - components : 리액트의 컴포넌트들을 관리하기 위한 폴더
