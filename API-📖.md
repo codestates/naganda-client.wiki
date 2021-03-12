@@ -101,91 +101,42 @@
 # Schedule
 
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Save</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+
 </details>
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Modify</strong> <img src="https://img.shields.io/badge/PUT-orange?style=flat"></summary>
+
 </details>
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Best And Worst</strong> <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat"></summary>
+
 </details>
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>Book Mark</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
+
 </details>
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+<summary><strong>One Schedule Information</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
+
 </details>
-### Save <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
+
 `/schedule/save`
 * Request: Authorization (Header), thumbnail, scheduleTitle, hashtag, scheduleTitle, detail, time, place
 * Response : id
 
-### Modify <img src="https://img.shields.io/badge/PUT-orange?style=flat">
 `/schedule/modify/:scheduleId`
 * Request: scheduleId (Path Parameter), Authorization (Header), thumbnail, scheduleTitle, hashtag, detailTitle, comment, time, place (추후에 변경될 가능성 있음)
 * Response : id
 
-### Best And Worst <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat">
 `/schedule/bestworst/:scheduleId`
 * Request: scheduleId (Path Parameter), Authorization (Header), best, worst
 * Response : message
 
-### Book Mark <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/schedule/bookmark/:scheduleId`
 * Request: scheduleId (Path Parameter), Authorization (Header), bookmark
 * Response : message
 
-### One Schedule Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
 `/schedule/:scheduleId`
 * Request : scheduleId (Path Parameter)
 * Response : schedule information
