@@ -4,7 +4,7 @@
 <details>
 <summary><strong>Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
-![Login-req](https://user-images.githubusercontent.com/54801463/110892083-b5699400-8336-11eb-8745-294494127e62.png)
+![Login-req (1)](https://user-images.githubusercontent.com/54801463/110892145-daf69d80-8336-11eb-9ccc-67d0eea76129.png)
 
 ![Login-res](https://user-images.githubusercontent.com/54801463/110892036-9ec33d00-8336-11eb-92f1-8be198395fa9.png)
 </details>
