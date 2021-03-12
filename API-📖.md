@@ -51,31 +51,24 @@
 <details>
 <summary><strong>Modify My Information</strong> <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat"></summary>
 
+![updateUserInfo-req](https://user-images.githubusercontent.com/54801463/110898963-97566080-8343-11eb-8a8a-132146d8670f.png)
 
+![updateUserInfo-res](https://user-images.githubusercontent.com/54801463/110898961-96253380-8343-11eb-86e8-aecd433faf29.png)
 </details>
 <details>
 <summary><strong>Unregister User</strong> <img src="https://img.shields.io/badge/DELETE-red?style=flat"></summary>
 
+![delete-req](https://user-images.githubusercontent.com/54801463/110899318-33806780-8344-11eb-993c-84ec96dddb1c.png)
 
+![delete-res](https://user-images.githubusercontent.com/54801463/110899314-32e7d100-8344-11eb-8eb9-af02b276e568.png)
 </details>
 <details>
 <summary><strong>Remove My Schedule</strong> <img src="https://img.shields.io/badge/DELETE-red?style=flat"></summary>
 
+![removeSchedules-req](https://user-images.githubusercontent.com/54801463/110899799-14360a00-8345-11eb-82c5-83702f267cd1.png)
+
+![removeSchedules-res](https://user-images.githubusercontent.com/54801463/110899797-139d7380-8345-11eb-9bd5-caa277ab10f8.png)
 </details>
-
-
-`/users/updateUserInfo`
-* Request: Authorization (Header), avatar(File), nickname, email, password
-* Response : message
-
-`/users/delete`
-* Request: Authorization (Header)
-* Response : message
-
-`/users/removeSchedules/:scheduleid`
-* Request: sheduleid (Path Parameter), Authorization (Header)
-* Response : message
-<br>
 
 ***
 
