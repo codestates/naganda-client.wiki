@@ -89,7 +89,7 @@
 ![top4-res](https://user-images.githubusercontent.com/54801463/110901436-ac34f300-8347-11eb-8d16-bc34b9c8dddb.png)
 </details>
 <details>
-<summary><strong>Search</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
+<summary><strong>Search</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
 ![search-req](https://user-images.githubusercontent.com/54801463/110901728-1cdc0f80-8348-11eb-97a7-d5a7ea03edf5.png)
 
