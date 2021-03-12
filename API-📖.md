@@ -6,137 +6,72 @@
 
 ![Login-req](https://user-images.githubusercontent.com/54801463/110892389-4f314100-8337-11eb-8aff-cbd694a4e145.png)
 
-![Login-res](https://user-images.githubusercontent.com/54801463/110892036-9ec33d00-8336-11eb-92f1-8be198395fa9.png)
+![Login-res](https://user-images.githubusercontent.com/54801463/110894665-991c2600-833b-11eb-8348-3f1cb4bee392.png)
 </details>
 <details>
 <summary><strong>Social Login (kakao)</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
 ![kakao-req](https://user-images.githubusercontent.com/54801463/110892969-69b7ea00-8338-11eb-9196-dfe66a564e4b.png)
 
-![kakao-res](https://user-images.githubusercontent.com/54801463/110892974-6ae91700-8338-11eb-9c74-83aa5ab40190.png)
+![kakao-res](https://user-images.githubusercontent.com/54801463/110894664-98838f80-833b-11eb-9738-10b8c9eeae05.png)
 </details>
 <details>
 <summary><strong>Guest Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
 ![Guest-req](https://user-images.githubusercontent.com/54801463/110893330-1befb180-8339-11eb-90fa-c5d004c6ed59.png)
 
-![Guest-res](https://user-images.githubusercontent.com/54801463/110893333-1e520b80-8339-11eb-94d4-3dcb428b64ff.png)
+![Guest-res](https://user-images.githubusercontent.com/54801463/110894661-97eaf900-833b-11eb-840d-614b4b038839.png)
 </details>
-
-### Guest Login <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/users/guest`
-* Request : .
-* Response :accessToken, refreshToken(Header), message
-<br>
 
 ***
 
 # Mypage
 
 <details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
-</details>
-<details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
-</details>
-<details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
-</details>
-<details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
-</details>
-<details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
-</details>
-<details>
-<summary>바밤바</summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
-</details>
-### Logout <img src="https://img.shields.io/badge/DELETE-red?style=flat">
-`/users/logout`
-* Request : Authorization(Header)
-* Response : email, message
+<summary><strong>Logout</strong> <img src="https://img.shields.io/badge/DELETE-red?style=flat"></summary>
 
-### My Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/users/myinfo`
-* Request : Authorization(Header)
-* Response : avatar, nickname, email
+![Logout-req](https://user-images.githubusercontent.com/54801463/110895727-93274480-833d-11eb-86e7-b2b38866d1e1.png)
 
-### My Schedule Information <img src="https://img.shields.io/badge/GET-blue?style=flat">
-`/users/schedules`
-* Request : Authorization(Header)
-* Response : myScheduleList
+![Logout-res](https://user-images.githubusercontent.com/54801463/110895722-91f61780-833d-11eb-9e41-53cc44e9fdb0.png)
+</details>
+<details>
+<summary><strong>My Information</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
 
-### Modify My Information <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat">
+![myinfo-req](https://user-images.githubusercontent.com/54801463/110896202-763f4100-833e-11eb-8fdb-1964a0b4915d.png)
+
+![myinfo-res](https://user-images.githubusercontent.com/54801463/110896201-750e1400-833e-11eb-9efd-777d62eb8c74.png)
+</details>
+<details>
+<summary><strong>My Schedule Information</strong> <img src="https://img.shields.io/badge/GET-blue?style=flat"></summary>
+
+![schedules-req](https://user-images.githubusercontent.com/54801463/110896968-f2865400-833f-11eb-9fa5-acae3cdf8a55.png)
+
+![schedules-res](https://user-images.githubusercontent.com/54801463/110896964-f1552700-833f-11eb-9b8b-38ee3baed1d4.png)
+</details>
+<details>
+<summary><strong>Modify My Information</strong> <img src="https://img.shields.io/badge/PATCH-5CD1E5?style=flat"></summary>
+
+
+</details>
+<details>
+<summary><strong>Unregister User</strong> <img src="https://img.shields.io/badge/DELETE-red?style=flat"></summary>
+
+
+</details>
+<details>
+<summary><strong>Remove My Schedule</strong> <img src="https://img.shields.io/badge/DELETE-red?style=flat"></summary>
+
+</details>
+
+
 `/users/updateUserInfo`
 * Request: Authorization (Header), avatar(File), nickname, email, password
 * Response : message
 
-### Unregister User <img src="https://img.shields.io/badge/DELETE-red?style=flat">
 `/users/delete`
 * Request: Authorization (Header)
 * Response : message
 
-### Remove My Schedule <img src="https://img.shields.io/badge/DELETE-red?style=flat">
 `/users/removeSchedules/:scheduleid`
 * Request: sheduleid (Path Parameter), Authorization (Header)
 * Response : message
