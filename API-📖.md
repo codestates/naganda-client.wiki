@@ -4,47 +4,24 @@
 <details>
 <summary><strong>Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
 
-![Login-req (1)](https://user-images.githubusercontent.com/54801463/110892145-daf69d80-8336-11eb-9ccc-67d0eea76129.png)
+![Login-req](https://user-images.githubusercontent.com/54801463/110892389-4f314100-8337-11eb-8aff-cbd694a4e145.png)
 
 ![Login-res](https://user-images.githubusercontent.com/54801463/110892036-9ec33d00-8336-11eb-92f1-8be198395fa9.png)
 </details>
 <details>
 <summary><strong>Social Login (kakao)</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+
+![kakao-req](https://user-images.githubusercontent.com/54801463/110892969-69b7ea00-8338-11eb-9196-dfe66a564e4b.png)
+
+![kakao-res](https://user-images.githubusercontent.com/54801463/110892974-6ae91700-8338-11eb-9c74-83aa5ab40190.png)
 </details>
 <details>
 <summary><strong>Guest Login</strong> <img src="https://img.shields.io/badge/POST-brightgreen?style=flat"></summary>
-<ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
-    <ul>
-      <li>
-        <strong>sample</strong>
-      </li>
+
+![Guest-req](https://user-images.githubusercontent.com/54801463/110893330-1befb180-8339-11eb-90fa-c5d004c6ed59.png)
+
+![Guest-res](https://user-images.githubusercontent.com/54801463/110893333-1e520b80-8339-11eb-94d4-3dcb428b64ff.png)
 </details>
-
-
-`/users/login`
-* Request : email, password
-* Response : accessToken, refreshToken(Header), message
-<img width=550 src="https://lh3.googleusercontent.com/HxBjfYLHHTWipXW4ZiscTZZ473ZTSi-O6WtY8DTqyQz3s45p8ddPevOzr-ULwXlXo56sFabcdXglHekySjCqDJmCAOdZI1AHPmJyM_H9WuiBa7LkL360OJ-B_Nf8W_wjLabymYKrUHk">
-
-### Social Login (kakao) <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
-`/users/kakao`
-* Request : authorizationCode
-* Response : accessToken, message
 
 ### Guest Login <img src="https://img.shields.io/badge/POST-brightgreen?style=flat">
 `/users/guest`
