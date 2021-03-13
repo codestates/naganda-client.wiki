@@ -9,7 +9,7 @@
 <br><br>
 
 # Login Page
-<img width=1000 src="https://user-images.githubusercontent.com/69143207/108855517-6fb98580-762c-11eb-870b-e160a83c1f8c.png">
+![signin](https://user-images.githubusercontent.com/69143207/111029353-a6223d80-843f-11eb-8fb4-e30a086dfd7e.gif)
 
 <br><br>
 
