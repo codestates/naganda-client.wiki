@@ -14,7 +14,10 @@
 <br><br>
 
 # My Page
-<img width=1000 src="https://user-images.githubusercontent.com/69143207/108855537-747e3980-762c-11eb-9eef-87ec2a084059.png">
+
+## To Modify Avatar (image)
+
+![modifyavatar-min](https://user-images.githubusercontent.com/69143207/111029967-12eb0700-8443-11eb-8755-a1481554cf0a.gif)
 
 <br><br>
 
