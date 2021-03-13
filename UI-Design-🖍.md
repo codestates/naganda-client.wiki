@@ -21,6 +21,12 @@
 
 <br><br>
 
+## To Modify and delete UserInfo
+
+![modifyinfo](https://user-images.githubusercontent.com/69143207/111030161-23e84800-8444-11eb-9786-fd0d62e1c6c0.gif)
+
+<br><br>
+
 # Schedule Page
 <img width=500 src="https://user-images.githubusercontent.com/69143207/108855553-78aa5700-762c-11eb-9eb6-77f55797dccc.png">
 
