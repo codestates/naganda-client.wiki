@@ -23,7 +23,6 @@
 
 ## To Modify and delete UserInfo
 
-![modifyinfo](https://user-images.githubusercontent.com/69143207/111030161-23e84800-8444-11eb-9786-fd0d62e1c6c0.gif)
 ![changeUserinfo](https://user-images.githubusercontent.com/69143207/111030304-c1437c00-8444-11eb-8ef3-b589c2aaf57d.gif)
 
 
