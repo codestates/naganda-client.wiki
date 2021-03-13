@@ -366,91 +366,90 @@ Redux 를 이용한 사용자의 상태와 액션 (로그인, 회원가입 등) 
   <li>
     <span><strong>Contributions</strong></span>
     <ol>
-      <li>모듈화 및 esLint셋팅
+      <li>Figma 로 전반적인 디자인 구상
         <ul>
-          <li>프로젝트 개발환경 셋팅 및 모듈 설치</li>
-          <li>esLint로 문법 통일화</li>
+          <li>개발할 서비스의 대략적인 색감과 레이아웃을 확정함</li>
+          <li>별도 CSS 학습을 통해 Flexbox 와 Grid 에 대한 이해도를 높임</li>
         </ul>
       </li>
-      <li>mongoose를 이용해 mongoDB 스키마 제작
+      <li>HTML, SCSS 를 통한 마크업 및 CSS 진행
         <ul>
-          <li>noSQL인 mongoDB를 mongoose를 통해 틀 지정</li>
+          <li>웹앱 번들러 Parcel 을 이용한 마크업 테스트 진행</li>
+          <li>SCSS 의 변수 설정, Reset CSS, 반응형 웹 을 위한 mixin 설정</li>
+          <li>메인 랜딩페이지, 회원가입 및 로그인, 마이페이지, 스케줄러 파트 진행</li>
+          <li>회원가입과 로그인 페이지를 한 화면에 구현</li>
         </ul>
       </li>
-      <li>jsonwebtoken(JWT) 설정
+      <li>React Page 에 마크업 사항 적용
         <ul>
-          <li>JWT를 통해 인증구현</li>
-          <li>액세스토큰과 리프레시토큰을 생성해 토큰을 생성하고 갱신할 수 있도록 함</li>
+          <li>svg 파일을 리액트에 사용하기 위한 svgr/webpack, webpack-cli, url-loader 설치 및 config 설정</li>
+          <li>esLint 와 prettierrc 초기 세팅 진행</li>
         </ul>
       </li>
-      <li>multer 적용
+      <li>페이지마다 헤더 및 푸터 그리고 버튼 생성, 스크롤시 고정된 채로 애니메이션 효과 구현
         <ul>
-          <li>회원정보를 수정하고 관리하는 과정에서 이미지를 업로드 및 변경할 수 있도록 관리</li>
-          <li>스케줄을 생성할 때 썸네일을 추가하거나 변경할 수 있도록 관리</li>
-          <li>업로드되는 이미지가 multer-s3모듈을 통해 S3 버킷에 업로드 될 수 있도록 설정</li>
+          <li>마우스 스크롤 이벤트 시 나타나는 간헐적인 에러메시지 해결</li>
+          <li>useRef() 로 생성된 객체 내 current 가 null 일 때를 처리해 주었음</li>
         </ul>
       </li>
       <li>POST | Signup
         <ul>
-          <li>회원가입 API</li>
-          <li>유효성 검사</li>
-          <li>users 컬렉션에 데이터 추가</li>
+          <li>회원가입 요청 기능 구현</li>
+          <li>백엔드 API 에서 Error 일 시 내려주는 유효성 검사 메시지 렌더링 구현</li>
         </ul>
       </li>
       <li>POST | Login
         <ul>
-          <li>로그인 API</li>
-          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
-          <li>users 컬렉션에 데이터 조회</li>
+          <li>Access Token, Refresh Token 처리 (localStorage)</li>
+          <li>유효성 검사 메시지 렌더링 구현</li>
         </ul>
       </li>
-      <li>POST | Guest Login
+      <li>POST | Kakao (Social Login)
         <ul>
-          <li>게스트로그인 API</li>
-          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
-          <li>users 컬렉션에 데이터 추가</li>
+          <li>Rest API 를 통해 구현한 서버 코드에 맞추어 new URL(), Redirect URI 를 사용</li>
+          <li>리다이렉트 시 받는 인증 코드를 서버에 요청으로 전달</li>
         </ul>
       </li>
       <li>DELETE | Logout
         <ul>
-          <li>게스트로그아웃 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 삭제</li>
+          <li>게스트의 경우 로그아웃 시 정보가 삭제</li>
+          <li>일반 회원 시 AccessToken, RefreshToken 삭제</li>
+        </ul>
+      </li>
+      <li>POST | Guest Login
+        <ul>
+          <li>서버로 게스트 로그인 요청 처리 </li>
         </ul>
       </li>
       <li>GET | My Information
         <ul>
-          <li>내정보 불러오기 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 조회</li>
+          <li>로그인 시 마이 페이지에 내 정보 (닉네임, 이메일 등) 를 렌더링</li>
+        </ul>
+      </li>
+      <li>비회원이 URI 로 /mypage 접근 시 사용을 제한하는 Modal 창 제작
+        <ul>
+          <li>mypage 의 뒷 배경이 어두워지면서 Modal 창 등장/li>
+          <li>토큰을 발급받지 못한 비인가 사용자 이므로 Modal 창에서 회원가입으로 유도하게 하였음</li>
+          <li>회원이 간혹 해당 Modal 창을 0.1초 보게 되는 순간을 토큰을 가지고 있는지 유무로 보지 못하게 하였음</li>
         </ul>
       </li>
       <li>DELETE | Unregister User
         <ul>
-          <li>회원탈퇴 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 삭제</li>
+          <li>회원탈퇴 요청 코드 구현</li>
+          <li>마이 페이지에서 ‘Delete Userinfo’ 버튼을 누를 시 모달창으로 한번 더 물어서 탈퇴 처리 진행</li>
         </ul>
       </li>
-      <li>POST | Save Head / Save Body
+      <li>PATCH | updateUserinfo
         <ul>
-          <li>스케줄 저장 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 추가</li>
+          <li>회원 정보 (아바타, 닉네임, 이메일, 비밀번호) 수정 요청 코드 구현</li>
+          <li>회원 정보 별로 버튼 을 통해 수정이 가능한 Modal 창에 접근 가능하도록 제작</li>
+          <li>서버의 multer 연결과 관련해 formData 를 통한 사용자 아바타 이미지를 요청 및 응답 을 통해 적용</li>
         </ul>
       </li>
-      <li>PUT | Modify Head / Modify Body
+      <li>Scheduler 페이지 부분 기능 구현을 위한 react-beautiful-dnd 적용
         <ul>
-          <li>스케줄 수정 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 업데이트</li>
-        </ul>
-      </li>
-      <li>PATCH | Best And Worst
-        <ul>
-          <li>좋아요/싫어요 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 업데이트</li>
+          <li>Drag and Drop 기능 적용</li>
+          <li>스케줄 생성 modal 생성 및 스케줄 생성(추가), 삭제 기능 적용</li>
         </ul>
       </li>
     </ol>
