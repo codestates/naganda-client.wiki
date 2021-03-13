@@ -1,9 +1,9 @@
-### 박단비(@risha939 | Backend)
+### 박단비(@risha939 | Backend) <a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=flat&logo=github" style="height : auto; margin-left : 10px; margin-right : 10px;"></a> <a href="https://velog.io/@risha939"><img src="https://img.shields.io/badge/Blog-risha939-orange?logo=Blogger"></a>
+
 예시) 하나 하나, 계단을 오른다 1st 프로젝트에 이어 두 번 째로 시작해본 프로젝트. 아무래도 두 번 째이다보니, 백지에서부터 프로젝트를 쌓아올린다는 막막함은 확실히 퍼스트보다 덜했습니다. 프로젝트의 규모가 더 커지고 DB의 관계도가 복잡해지면서 백엔드 입장에서도 도전적인 경험이었습니다. 하지만, 비록 프로젝트의 규모가 커지고 문제도 더욱 많아지더라도, 1st 프로젝트를 진행하며 어느 정도 감이 잡혔는지, 이번에는 난이도가 올라갔음에도 불구하고 계획한 대로 일정이 착착 진행되어 무언가 딱 들어맞는 느낌이 들었습니다. typeORM을 이용하면서 단계별로 문제에 봉착하며 해결하는데, 마치 계단을 한 계단 한 계단 차근차근 올라가며 실력이 붙는 기분이 들어 고양감을 느낄 수 있었습니다. 막히는 곳이 있더라도 차근차근, 공부를 해가며 단계별로 해결해가는 이 경험이, 앞으로의 개발 생활에서도 큰 도움이 될 것 같습니다.
 <details>
-<summary>Work Log | 박단비</summary>
+<summary>Work Log</summary>
 <ul>
-<li><a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=flat&logo=github" style="height : auto; margin-left : 10px; margin-right : 10px;"></a> <a href="https://velog.io/@risha939"><img src="https://img.shields.io/badge/Blog-risha939-orange?logo=Blogger"></a></li>
   <li><strong>Position</strong> : Back-End</li>
   <li><strong>Stack</strong> : nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas, AWS-EC2, AWS-S3, AWS-CloudFront, AWS-Route 53, AWS-Certificate Manager  </li>
 <li>
@@ -29,10 +29,13 @@
 
 <br>
 
+### 박수현(psh0121 | Backend) <a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=flat&logo=github" style="height : auto; margin-left : 10px; margin-right : 10px;"></a> <a href="https://onelight-stay.tistory.com"><img src="https://img.shields.io/badge/Blog-psh0121-orange?logo=Blogger"></a>
+
+`일단 한번 부딪혀 보자` 이전에 첫 프로젝트를 진행하면서 내 스스로가 항상 부족하다고 생각했기 때문에 팀원들과 의견을 주고받을때 소극적으로 행동 했었습니다. 하지만 두번째 프로젝트를 진행하면서 팀원들간에 소통이 굉장히 중요하다는 것을 느꼈고, 스스로 부족하다고 판단내리기 전에 적극적으로 의견을 제시하고 부족한 부분을 공부해나가는것이 매우 중요하다는 것을 깨닫게 되었습니다. 이번에 mongoDB와 mongoose라는 새로운 스택을 사용하기전에 도전한다는 것에 대해 두려움이 있었는데 팀원과 소통하면서 학습하는 과정에서 이것저것 시도해보면서 새로운 스택만의 매력을 느낄 수 있었고 시야를 넓힐 수 있는 좋은 기회였던 것 같습니다.
+
 <details>
-<summary>박수현</summary>
+<summary>Work log</summary>
 <ul>
-<li><a href="https://github.com/psh0121"><img src="https://img.shields.io/badge/Github-psh0121-blue?style=plastic&logo=Github"></a></li>
   <li>Position: Back-End</li>
   <li>Stack: .</li>
   <li>
@@ -45,34 +48,63 @@
 
 <br>
 
+### 이정환(@risha939 | Backend) <a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=flat&logo=github" style="height : auto; margin-left : 10px; margin-right : 10px;"></a> <a href="https://velog.io/@risha939"><img src="https://img.shields.io/badge/Blog-risha939-orange?logo=Blogger"></a>
+
+예시) 하나 하나, 계단을 오른다 1st 프로젝트에 이어 두 번 째로 시작해본 프로젝트. 아무래도 두 번 째이다보니, 백지에서부터 프로젝트를 쌓아올린다는 막막함은 확실히 퍼스트보다 덜했습니다. 프로젝트의 규모가 더 커지고 DB의 관계도가 복잡해지면서 백엔드 입장에서도 도전적인 경험이었습니다. 하지만, 비록 프로젝트의 규모가 커지고 문제도 더욱 많아지더라도, 1st 프로젝트를 진행하며 어느 정도 감이 잡혔는지, 이번에는 난이도가 올라갔음에도 불구하고 계획한 대로 일정이 착착 진행되어 무언가 딱 들어맞는 느낌이 들었습니다. typeORM을 이용하면서 단계별로 문제에 봉착하며 해결하는데, 마치 계단을 한 계단 한 계단 차근차근 올라가며 실력이 붙는 기분이 들어 고양감을 느낄 수 있었습니다. 막히는 곳이 있더라도 차근차근, 공부를 해가며 단계별로 해결해가는 이 경험이, 앞으로의 개발 생활에서도 큰 도움이 될 것 같습니다.
 <details>
-<summary>이정환</summary>
+<summary>Work Log</summary>
 <ul>
-<li><a href="https://github.com/JuicyJerry"><img src="https://img.shields.io/badge/Github-JuicyJerry-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Front-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
+  <li><strong>Position</strong> : Back-End</li>
+  <li><strong>Stack</strong> : nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas, AWS-EC2, AWS-S3, AWS-CloudFront, AWS-Route 53, AWS-Certificate Manager  </li>
+<li>
+<span><strong>Stack</strong></span>
     <ul>
       <li>
-        <strong>sample</strong>
+        nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas
       </li>
+<li>
+        AWS : EC2, S3, CloudFront, Route 53, Certificate Manager
+      </li>
+</ul>
+</li>
+  <li>
+<span><strong>Contributions</strong></span>
+    <ul>
+<li><strong>sample</strong></li>
+<li><strong>sample</strong></li>
+<li><strong>sample</strong></li>
+</ul>
+</li>
 </details>
 
 <br>
 
+### 정광묵(@risha939 | Backend) <a href="https://github.com/risha939"><img src="https://img.shields.io/badge/Github-risha939-blue?style=flat&logo=github" style="height : auto; margin-left : 10px; margin-right : 10px;"></a> <a href="https://velog.io/@risha939"><img src="https://img.shields.io/badge/Blog-risha939-orange?logo=Blogger"></a>
+
+예시) 하나 하나, 계단을 오른다 1st 프로젝트에 이어 두 번 째로 시작해본 프로젝트. 아무래도 두 번 째이다보니, 백지에서부터 프로젝트를 쌓아올린다는 막막함은 확실히 퍼스트보다 덜했습니다. 프로젝트의 규모가 더 커지고 DB의 관계도가 복잡해지면서 백엔드 입장에서도 도전적인 경험이었습니다. 하지만, 비록 프로젝트의 규모가 커지고 문제도 더욱 많아지더라도, 1st 프로젝트를 진행하며 어느 정도 감이 잡혔는지, 이번에는 난이도가 올라갔음에도 불구하고 계획한 대로 일정이 착착 진행되어 무언가 딱 들어맞는 느낌이 들었습니다. typeORM을 이용하면서 단계별로 문제에 봉착하며 해결하는데, 마치 계단을 한 계단 한 계단 차근차근 올라가며 실력이 붙는 기분이 들어 고양감을 느낄 수 있었습니다. 막히는 곳이 있더라도 차근차근, 공부를 해가며 단계별로 해결해가는 이 경험이, 앞으로의 개발 생활에서도 큰 도움이 될 것 같습니다.
 <details>
-<summary>정광묵</summary>
+<summary>Work Log</summary>
 <ul>
-<li><a href="https://github.com/seolleung2"><img src="https://img.shields.io/badge/Github-seolleung2-blue?style=plastic&logo=Github"></a></li>
-  <li>Position: Front-End</li>
-  <li>Stack: .</li>
-  <li>
-<span>Contributions</span>
+  <li><strong>Position</strong> : Back-End</li>
+  <li><strong>Stack</strong> : nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas, AWS-EC2, AWS-S3, AWS-CloudFront, AWS-Route 53, AWS-Certificate Manager  </li>
+<li>
+<span><strong>Stack</strong></span>
     <ul>
       <li>
-        <strong>sample</strong>
+        nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas
       </li>
+<li>
+        AWS : EC2, S3, CloudFront, Route 53, Certificate Manager
+      </li>
+</ul>
+</li>
+  <li>
+<span><strong>Contributions</strong></span>
+    <ul>
+<li><strong>sample</strong></li>
+<li><strong>sample</strong></li>
+<li><strong>sample</strong></li>
+</ul>
+</li>
 </details>
-
 <br>
