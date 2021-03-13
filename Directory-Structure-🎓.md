@@ -14,8 +14,8 @@
     - **PopupWithdrawal** : Delete 버튼을 누를 시 회원 탈퇴 유무를 재확인하는 모달창 및 탈퇴 기능 구현을 하는 디렉토리
     - **SchedulePage** : 스케줄러 메인과 헤시태그가 있는 컴포넌트로 구성되어 있으며, SchedulerBoard 를 부모로 하여 아침, 오후, 심야 등으로 이어지는 ScColumn 컴포넌트가 담겨 있음.
       - **ScCards** : ScColumn 의 자식 요소, 카드 하나를 뜻하는 ScCard.js 와 카드 하나를 추가하는 AddCard.js 컴포넌트로 구성된 디렉토리
-  - **pages** : 
-  - **utils** : 
+  - **pages** : 실제 URL 라우팅이 연결되어 있으며 App 에서 바로 이어지는 실제 페이지 하나 하나를 의미하는 컴포넌트가 담긴 디렉토리
+  - **utils** : 매번 서버에 요청 시마다 axios 를 쓰는 것을 편리하게 하기 위해 axios 요청을 모듈화 해놓은 axios.js 파일이 담긴 디렉토리
 
 ### Backend
 - **router** : 클라이언트의 요청에 맞게 데이터베이스와 버킷을 관리하기 위한 로직이 담겨 있는 폴더
