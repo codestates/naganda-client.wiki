@@ -354,15 +354,12 @@ Redux 를 이용한 사용자의 상태와 액션 (로그인, 회원가입 등) 
 <details>
 <summary>Work Log</summary>
 <ul>
-  <li><strong>Position</strong> : Back-End</li>
+  <li><strong>Position</strong> : Front-End</li>
   <li>
     <span><strong>Stack</strong></span>
     <ul>
       <li>
-        nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas
-      </li>
-      <li>
-        AWS : EC2, S3, CloudFront, Route 53, Certificate Manager
+        React, Hooks, Redux, Sass (Scss), HTML, CSS, Javascript, React-beautiful-dnd
       </li>
     </ul>
   </li>
