@@ -1,5 +1,5 @@
 # Landing Page
-<img width=500 src="https://user-images.githubusercontent.com/69143207/108855434-59132e80-762c-11eb-89d9-f3f00fcf9ba6.png">
+용량이 줄지를 않아요.. ㅠㅠㅠㅠ
 
 <br><br>
 
