@@ -29,7 +29,8 @@
 <br><br>
 
 # Schedule Page
-<img width=500 src="https://user-images.githubusercontent.com/69143207/108855553-78aa5700-762c-11eb-9eb6-77f55797dccc.png">
+
+![scheduler-main](https://user-images.githubusercontent.com/69143207/111030393-4fb7fd80-8445-11eb-9a99-20e3607b60ec.gif)
 
 <br><br>
 
