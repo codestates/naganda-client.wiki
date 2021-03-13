@@ -1,5 +1,5 @@
 - [홈 🏠](https://github.com/codestates/im25project6-client/wiki)
-  - [Stack 📡]()
+  - [Stack 📡](https://github.com/codestates/naganda-client/wiki/Stack-%F0%9F%93%A1)
 
 - Team 👩🏻‍💻🧑🏻‍💻👩🏻‍💻🧑🏻‍💻
   - [Members 😃](https://github.com/codestates/im25project6-client/wiki/Members-%F0%9F%98%83)
