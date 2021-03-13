@@ -51,19 +51,93 @@
   <li>
     <span><strong>Contributions</strong></span>
     <ol>
-      <li><strong>로그인 API</strong></li>
-      <li><strong>게스트 로그인 API</strong></li>
-      <li><strong>스케줄 저장 API</strong></li>
-      <li><strong>스케줄 수정 API</strong></li>
-      <li><strong>게스트 로그아웃 API</strong></li>
-      <li><strong>좋아요/싫어요 API</strong></li>
-      <li><strong>회원가입 API</strong></li>
-      <li><strong>내정보 불러오기 API</strong></li>
-      <li><strong>회원탈퇴 API</strong></li>
-      <li><strong>모듈화 및 esLint셋팅</strong></li>
-      <li><strong>mongoose를 이용해 mongoDB 틀 제작하기</strong></li>
-      <li><strong>multer 적용</strong></li>
-      <li><strong>JWT 적용</strong></li>
+      <li>모듈화 및 esLint셋팅
+        <ul>
+          <li>프로젝트 개발환경 셋팅 및 모듈 설치</li>
+          <li>esLint로 문법 통일화</li>
+        </ul>
+      </li>
+      <li>mongoose를 이용해 mongoDB 스키마 제작
+        <ul>
+          <li>noSQL인 mongoDB를 mongoose를 통해 틀 지정</li>
+        </ul>
+      </li>
+      <li>jsonwebtoken(JWT) 설정
+        <ul>
+          <li>JWT를 통해 인증구현</li>
+          <li>액세스토큰과 리프레시토큰을 생성해 토큰을 생성하고 갱신할 수 있도록 함</li>
+        </ul>
+      </li>
+      <li>multer 적용
+        <ul>
+          <li>회원정보를 수정하고 관리하는 과정에서 이미지를 업로드 및 변경할 수 있도록 관리</li>
+          <li>스케줄을 생성할 때 썸네일을 추가하거나 변경할 수 있도록 관리</li>
+          <li>업로드되는 이미지가 multer-s3모듈을 통해 S3 버킷에 업로드 될 수 있도록 설정</li>
+        </ul>
+      </li>
+      <li>POST | Signup
+        <ul>
+          <li>회원가입 API</li>
+          <li>유효성 검사</li>
+          <li>users 컬렉션에 데이터 추가</li>
+        </ul>
+      </li>
+      <li>POST | Login
+        <ul>
+          <li>로그인 API</li>
+          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
+          <li>users 컬렉션에 데이터 조회</li>
+        </ul>
+      </li>
+      <li>POST | Guest Login
+        <ul>
+          <li>게스트로그인 API</li>
+          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
+          <li>users 컬렉션에 데이터 추가</li>
+        </ul>
+      </li>
+      <li>DELETE | Logout
+        <ul>
+          <li>게스트로그아웃 API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>users 컬렉션에 데이터 삭제</li>
+        </ul>
+      </li>
+      <li>GET | My Information
+        <ul>
+          <li>내정보 불러오기 API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>users 컬렉션에 데이터 조회</li>
+        </ul>
+      </li>
+      <li>DELETE | Unregister User
+        <ul>
+          <li>회원탈퇴 API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>users 컬렉션에 데이터 삭제</li>
+        </ul>
+      </li>
+      <li>POST | Save Head / Save Body
+        <ul>
+          <li>스케줄 저장 API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>schedules 컬렉션에 데이터 추가</li>
+        </ul>
+      </li>
+      <li>PUT | Modify Head / Modify Body
+        <ul>
+          <li>스케줄 수정 API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>schedules 컬렉션에 데이터 업데이트</li>
+        </ul>
+      </li>
+      <li>PATCH | Best And Worst
+        <ul>
+          <li>좋아요/싫어요 API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>schedules 컬렉션에 데이터 업데이트</li>
+        </ul>
+      </li>
     </ol>
   </li>
 </details>
