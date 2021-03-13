@@ -4,7 +4,7 @@
 <br><br>
 
 # SignUp Page
-<img width=1000 src="https://user-images.githubusercontent.com/69143207/108855500-6a5c3b00-762c-11eb-99ba-2c771c0c5006.png">
+![signup](https://user-images.githubusercontent.com/69143207/111029106-2a73c100-843e-11eb-86f9-550c35a0bfc0.gif)
 
 <br><br>
 
