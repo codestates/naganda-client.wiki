@@ -2,20 +2,21 @@
 
 ### Frontend
 - src : 예시) 리액트의 컴포넌트들을 관리하기 위한 폴더
-  - _actions : 
-  - _reducers : 
-  - assets : 
-    - images : 
-    - scss : 
-  - components : 
-    - Headers : 
-    - mock : 
-    - PopupModify : 
-    - PopupWithdrawal : 
-    - SchedulePage : 
-      - ScCards : 
-  - pages : 
-  - utils : 
+  - **_actions** : 
+  - **_reducers** : 
+  - **assets** : 
+    - **images** : 
+    - **scss** : 
+  - **components** : 
+    - **Headers** : 
+    - **mock** : 
+    - **PopupModify** : 
+    - **PopupWithdrawal** : 
+    - **SchedulePage** : 
+      - **ScCards** : 
+  - **pages** : 
+  - **utils** : 
+
 ### Backend
 - **router** : 클라이언트의 요청에 맞게 데이터베이스와 버킷을 관리하기 위한 로직이 담겨 있는 폴더
 - **models** : 데이터가 들어가기 전에 체계적으로 들어갈 수 있게 하기 위해 짜여진 컬렉션 모델링 파일을 관리하기 위한 폴더
