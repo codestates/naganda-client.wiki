@@ -34,16 +34,38 @@
 `일단 한번 부딪혀 보자` 이전에 첫 프로젝트를 진행하면서 내 스스로가 항상 부족하다고 생각했기 때문에 팀원들과 의견을 주고받을때 소극적으로 행동 했었습니다. 하지만 두번째 프로젝트를 진행하면서 팀원들간에 소통이 굉장히 중요하다는 것을 느꼈고, 스스로 부족하다고 판단내리기 전에 적극적으로 의견을 제시하고 부족한 부분을 공부해나가는것이 매우 중요하다는 것을 깨닫게 되었습니다. 이번에 mongoDB와 mongoose라는 새로운 스택을 사용하기전에 도전한다는 것에 대해 두려움이 있었는데 팀원과 소통하면서 학습하는 과정에서 이것저것 시도해보면서 새로운 스택만의 매력을 느낄 수 있었고 시야를 넓힐 수 있는 좋은 기회였던 것 같습니다.
 
 <details>
-<summary>Work log</summary>
+<summary>Work Log</summary>
 <ul>
-  <li>Position: Back-End</li>
-  <li>Stack: .</li>
+  <li><strong>Position</strong> : Back-End</li>
   <li>
-<span>Contributions</span>
+    <span><strong>Stack</strong></span>
     <ul>
       <li>
-        <strong>sample</strong>
+        nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas
       </li>
+      <li>
+        AWS : EC2, S3, CloudFront, Route 53, Certificate Manager
+      </li>
+    </ul>
+  </li>
+  <li>
+    <span><strong>Contributions</strong></span>
+    <ol>
+      <li><strong>로그인 API</strong></li>
+      <li><strong>게스트 로그인 API</strong></li>
+      <li><strong>스케줄 저장 API</strong></li>
+      <li><strong>스케줄 수정 API</strong></li>
+      <li><strong>게스트 로그아웃 API</strong></li>
+      <li><strong>좋아요/싫어요 API</strong></li>
+      <li><strong>회원가입 API</strong></li>
+      <li><strong>내정보 불러오기 API</strong></li>
+      <li><strong>회원탈퇴 API</strong></li>
+      <li><strong>모듈화 및 esLint셋팅</strong></li>
+      <li><strong>mongoose를 이용해 mongoDB 틀 제작하기</strong></li>
+      <li><strong>multer 적용</strong></li>
+      <li><strong>JWT 적용</strong></li>
+    </ol>
+  </li>
 </details>
 
 <br>
