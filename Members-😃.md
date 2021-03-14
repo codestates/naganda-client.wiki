@@ -437,10 +437,9 @@ Redux 를 이용한 사용자의 상태와 액션 (로그인, 회원가입 등) 
           <li>서버의 multer 연결과 관련해 formData 를 통한 사용자 아바타 이미지를 요청 및 응답 을 통해 적용</li>
         </ul>
       </li>
-      <li>Scheduler 페이지 부분 기능 구현을 위한 react-beautiful-dnd 적용
+      <li>Scheduler 페이지 부분 기능 구현을 위한 마크업 및 CSS 작업 진행
         <ul>
-          <li>Drag and Drop 기능 적용</li>
-          <li>스케줄 생성 modal 생성 및 스케줄 생성(추가), 삭제 기능 적용</li>
+          <li>스케줄을 만드는 modal 생성 및 스케줄 추가 삭제 기능 추가</li>
         </ul>
       </li>
     </ol>
