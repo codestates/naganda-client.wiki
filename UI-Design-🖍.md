@@ -43,7 +43,7 @@
 
 # My Page - Unauthorized User (로그인 없이 주소창으로 마이페이지 접근 시)
 
-![unauthorized](https://user-images.githubusercontent.com/69143207/111070376-d5ef4500-8514-11eb-9b3e-dbbcd6bdf4fc.gif)
+![unauthorized](https://user-images.githubusercontent.com/69143207/111070513-734a7900-8515-11eb-8f9b-23e51b6267ca.gif)
 
 <br><br>
 
