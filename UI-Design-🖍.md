@@ -30,6 +30,12 @@
 
 <br><br>
 
+# My Page - To Modify Avatar (Image)
+
+![modifyAvatar](https://user-images.githubusercontent.com/69143207/111059875-0d8dcb00-84dc-11eb-8172-b65f0898afd4.gif)
+
+<br><br>
+
 ## To Modify and delete UserInfo
 
 ![changeUserinfo](https://user-images.githubusercontent.com/69143207/111030304-c1437c00-8444-11eb-8ef3-b589c2aaf57d.gif)
