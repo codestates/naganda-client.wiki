@@ -26,9 +26,7 @@
 
 # My Page
 
-## To Modify Avatar (image) - Responsive Web
-
-![modifyavatar-min](https://user-images.githubusercontent.com/69143207/111029967-12eb0700-8443-11eb-8755-a1481554cf0a.gif)
+![mypage](https://user-images.githubusercontent.com/69143207/111059747-54c78c00-84db-11eb-9f83-15452e32dd28.gif)
 
 <br><br>
 
