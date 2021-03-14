@@ -91,6 +91,13 @@
           <li>schedules 컬렉션에서 데이터 업데이트</li>
         </ul>
       </li>
+      <li>GET | Book Mark
+        <ul>
+          <li>Book Mark API</li>
+          <li>미들웨어 인증 작동</li>
+          <li>schedules 컬렉션에서 데이터 조회</li>
+        </ul>
+      </li>
     </ol>
   </li>
 </details>
