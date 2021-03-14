@@ -11,7 +11,7 @@
 
 ---
 
-<img src="https://user-images.githubusercontent.com/65241463/111037526-c960e300-8467-11eb-9abe-a9523d925a7c.gif">
+<img width=700 src="https://user-images.githubusercontent.com/65241463/111037526-c960e300-8467-11eb-9abe-a9523d925a7c.gif">
 
 ### `당신의 하루를 정리해 보세요!`
 
