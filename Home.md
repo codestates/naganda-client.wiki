@@ -43,3 +43,6 @@
 |이정환|🎡Frontend|
 |박단비|🎠Backend|
 |박수현|🎠Backend|
+
+# For project details
+🧚‍♀[checkout WIKI](https://github.com/codestates/naganda-client/wiki)🧚‍♂
