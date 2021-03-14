@@ -228,106 +228,41 @@
 <details>
 <summary>Work Log</summary>
 <ul>
-  <li><strong>Position</strong> : Back-End</li>
+  <li><strong>Position</strong> : Front-End</li>
   <li>
     <span><strong>Stack</strong></span>
     <ul>
       <li>
-        nodejs, express, Javascript, mongoDB, mongoose, mongoDB Atlas
-      </li>
-      <li>
-        AWS : EC2, S3, CloudFront, Route 53, Certificate Manager
+        React, Hooks, Redux, Sass (Scss), HTML, CSS, Javascript, React-beautiful-dnd
       </li>
     </ul>
   </li>
   <li>
     <span><strong>Contributions</strong></span>
     <ol>
-      <li>모듈화 및 esLint셋팅
+      <li>HTML, SCSS 를 통한 마크업 및 CSS 진행
         <ul>
-          <li>프로젝트 개발환경 셋팅 및 모듈 설치</li>
-          <li>esLint로 문법 통일화</li>
+          <li>메인 렌딩페이지 내 검색 기능 구현</li>
+          <li>검색 결과페이지 구현</li>
+          <li>스케줄러 구현</li>
         </ul>
       </li>
-      <li>mongoose를 이용해 mongoDB 스키마 제작
+      <li> 메인 렌딩페이지 검색 기능
         <ul>
-          <li>noSQL인 mongoDB를 mongoose를 통해 틀 지정</li>
+          <li>form 태그에 사용자가 입력한 키워드(해쉬태그)를 받아서 관련 데이터 조회</li>
+          <li>검색 결과 페이지로 이동시키기</li>
         </ul>
       </li>
-      <li>jsonwebtoken(JWT) 설정
+      <li> 검색 결과페이지 구현
         <ul>
-          <li>JWT를 통해 인증구현</li>
-          <li>액세스토큰과 리프레시토큰을 생성해 토큰을 생성하고 갱신할 수 있도록 함</li>
+          <li>핀터레스트의 UI를 모티브로 레이아웃 구현</li>
+          <li>form 태그에 사용자가 입력한 키워드(해쉬태그) 관련 스케줄 콘텐츠 조회 및 렌더링</li>
+          <li>스케줄 콘텐츠 데이터 생성</li>
         </ul>
       </li>
-      <li>multer 적용
+      <li>스케줄러 구현
         <ul>
-          <li>회원정보를 수정하고 관리하는 과정에서 이미지를 업로드 및 변경할 수 있도록 관리</li>
-          <li>스케줄을 생성할 때 썸네일을 추가하거나 변경할 수 있도록 관리</li>
-          <li>업로드되는 이미지가 multer-s3모듈을 통해 S3 버킷에 업로드 될 수 있도록 설정</li>
-        </ul>
-      </li>
-      <li>POST | Signup
-        <ul>
-          <li>회원가입 API</li>
-          <li>유효성 검사</li>
-          <li>users 컬렉션에 데이터 추가</li>
-        </ul>
-      </li>
-      <li>POST | Login
-        <ul>
-          <li>로그인 API</li>
-          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
-          <li>users 컬렉션에 데이터 조회</li>
-        </ul>
-      </li>
-      <li>POST | Guest Login
-        <ul>
-          <li>게스트로그인 API</li>
-          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
-          <li>users 컬렉션에 데이터 추가</li>
-        </ul>
-      </li>
-      <li>DELETE | Logout
-        <ul>
-          <li>게스트로그아웃 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 삭제</li>
-        </ul>
-      </li>
-      <li>GET | My Information
-        <ul>
-          <li>내정보 불러오기 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 조회</li>
-        </ul>
-      </li>
-      <li>DELETE | Unregister User
-        <ul>
-          <li>회원탈퇴 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 삭제</li>
-        </ul>
-      </li>
-      <li>POST | Save Head / Save Body
-        <ul>
-          <li>스케줄 저장 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 추가</li>
-        </ul>
-      </li>
-      <li>PUT | Modify Head / Modify Body
-        <ul>
-          <li>스케줄 수정 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 업데이트</li>
-        </ul>
-      </li>
-      <li>PATCH | Best And Worst
-        <ul>
-          <li>좋아요/싫어요 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 업데이트</li>
+          <li>트렐로 서비스를 모티브로 각 스케줄들이 드래그 앤 드랍되도록 기능 구현</li>
         </ul>
       </li>
     </ol>
