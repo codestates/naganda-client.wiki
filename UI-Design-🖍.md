@@ -5,6 +5,8 @@
 
 # SignUp Page
 ![signup](https://user-images.githubusercontent.com/69143207/111029106-2a73c100-843e-11eb-86f9-550c35a0bfc0.gif)
+![signup](https://user-images.githubusercontent.com/69143207/111059299-e33a0e80-84d7-11eb-9c41-e7558f05625c.gif)
+
 
 <br><br>
 
