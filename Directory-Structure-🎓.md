@@ -1,7 +1,7 @@
 ![Directory](https://user-images.githubusercontent.com/54801463/110907547-e951b300-8350-11eb-95fa-e7ad4deb5ce7.png)
 
 ### Frontend
-- src : 예시) 리액트의 컴포넌트들을 관리하기 위한 폴더
+- src : 리액트의 컴포넌트들을 관리하기 위한 폴더
   - **_actions** : 사용자, 혹은 카드 와 관련된 특정 액션 (회원가입, 추가 등) 을 정의한 함수를 관리하는 폴더
   - **_reducers** : 각 액션 타입에 따라 switch 와 case 구문으로 상태를 관리하는 폴더
   - **assets** : 서비스를 만드는데 필요한 CSS 구조와 image 파일들을 모아둔 폴더
