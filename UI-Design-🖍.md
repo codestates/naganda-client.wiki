@@ -10,6 +10,11 @@
 
 <br><br>
 
+# Landing Page - For Mobile
+![man-mobile](https://user-images.githubusercontent.com/69143207/111069531-d8e83680-8510-11eb-844e-bce054e35167.gif)
+
+<br><br>
+
 # SignUp Page
 ![signup](https://user-images.githubusercontent.com/69143207/111059299-e33a0e80-84d7-11eb-9c41-e7558f05625c.gif)
 
