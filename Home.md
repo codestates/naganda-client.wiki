@@ -36,3 +36,10 @@
 <img width=800 src="https://user-images.githubusercontent.com/65241463/110813635-07290480-82cc-11eb-83f8-0c2c301eae65.gif">
 
 # Member Info
+
+|팀원|담당|
+|------|---|
+|정광묵|🎡Frontend|
+|이정환|🎡Frontend|
+|박단비|🎠Backend|
+|박수현|🎠Backend|
