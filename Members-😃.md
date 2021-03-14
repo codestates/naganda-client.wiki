@@ -44,67 +44,51 @@
           <li>업로드되는 이미지가 multer-s3모듈을 통해 S3 버킷에 업로드 될 수 있도록 설정</li>
         </ul>
       </li>
-      <li>POST | Signup
+      <li>POST | kakao Login
         <ul>
-          <li>회원가입 API</li>
-          <li>유효성 검사</li>
-          <li>users 컬렉션에 데이터 추가</li>
-        </ul>
-      </li>
-      <li>POST | Login
-        <ul>
-          <li>로그인 API</li>
+          <li>kakao API 를 이용하여 유저정보 요청 후 DB에 저장</li>
           <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
-          <li>users 컬렉션에 데이터 조회</li>
+          <li>users 컬렉션에서 데이터 조회</li>
         </ul>
       </li>
-      <li>POST | Guest Login
+      <li>GET | Main Like
         <ul>
-          <li>게스트로그인 API</li>
-          <li>로그인시 액세스토큰과 리프레시토큰이 생성</li>
-          <li>users 컬렉션에 데이터 추가</li>
+          <li>Main Like API</li>
+          <li>Schedule 컬렉션에서 좋아요 제일 높은 4개의 데이터 조회</li>
         </ul>
       </li>
-      <li>DELETE | Logout
+      <li>GET | Search
         <ul>
-          <li>게스트로그아웃 API</li>
+          <li>Search API</li>
+          <li>Schedule 컬렉션에서 검색어 데이터 조회</li>
+        </ul>
+      </li>
+      <li>GET | My Schedule Information
+        <ul>
+          <li>My Schedule Information API</li>
           <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 삭제</li>
+          <li>Schedule 컬렉션에서 해당유저 데이터 조회</li>
         </ul>
       </li>
-      <li>GET | My Information
+      <li>PATCH | Modify My Information
         <ul>
-          <li>내정보 불러오기 API</li>
+          <li>Modify My Information API</li>
           <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 조회</li>
+          <li>users 컬렉션에서 데이터 업데이트</li>
         </ul>
       </li>
-      <li>DELETE | Unregister User
+      <li>DELETE | Remove My Schedule
         <ul>
-          <li>회원탈퇴 API</li>
+          <li>Remove My Schedule API</li>
           <li>미들웨어 인증 작동</li>
-          <li>users 컬렉션에 데이터 삭제</li>
-        </ul>
-      </li>
-      <li>POST | Save Head / Save Body
-        <ul>
-          <li>스케줄 저장 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 추가</li>
-        </ul>
-      </li>
-      <li>PUT | Modify Head / Modify Body
-        <ul>
-          <li>스케줄 수정 API</li>
-          <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 업데이트</li>
+          <li>Schedule 컬렉션에서 데이터 삭제</li>
         </ul>
       </li>
       <li>PATCH | Best And Worst
         <ul>
           <li>좋아요/싫어요 API</li>
           <li>미들웨어 인증 작동</li>
-          <li>schedules 컬렉션에 데이터 업데이트</li>
+          <li>schedules 컬렉션에서 데이터 업데이트</li>
         </ul>
       </li>
     </ol>
