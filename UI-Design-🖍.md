@@ -51,7 +51,7 @@
 
 # Schedule Page - To Move, Add, and Delete Schedule Cards
 
-![scheduler-main](https://user-images.githubusercontent.com/69143207/111030393-4fb7fd80-8445-11eb-9a99-20e3607b60ec.gif)
+![movingSchedule](https://user-images.githubusercontent.com/69143207/111060391-e1744900-84df-11eb-84fa-e5a2ddc068a3.gif)
 
 <br><br>
 
