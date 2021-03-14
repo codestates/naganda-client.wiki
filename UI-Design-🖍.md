@@ -41,6 +41,12 @@
 
 <br><br>
 
+# My Page - Unauthorized User (로그인 없이 주소창으로 마이페이지 접근 시)
+
+![unauthorized](https://user-images.githubusercontent.com/69143207/111070376-d5ef4500-8514-11eb-9b3e-dbbcd6bdf4fc.gif)
+
+<br><br>
+
 # My Page - To Modify Avatar (Image)
 
 ![modifyAvatar](https://user-images.githubusercontent.com/69143207/111059875-0d8dcb00-84dc-11eb-8172-b65f0898afd4.gif)
