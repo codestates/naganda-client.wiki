@@ -37,12 +37,12 @@
 
 # Member Info
 
-|팀원|담당|
-|------|---|
-|정광묵|🎡Frontend|
-|이정환|🎡Frontend|
-|박단비|🎠Backend|
-|박수현|🎠Backend|
+|팀원|담당|이메일|
+|------|---|----|
+|정광묵|🎡Frontend|seolleung22@gmail.com|
+|이정환|🎡Frontend|ljh8842@gmail.com|
+|박단비|🎠Backend|risha939@gmail.com|
+|박수현|🎠Backend|tngus2057@gmail.com|
 
 # For project details
-🧚‍♀[checkout WIKI](https://github.com/codestates/naganda-client/wiki)🧚‍♂
+🧚‍♀[Checkout WIKI](https://github.com/codestates/naganda-client/wiki)🧚‍♂
