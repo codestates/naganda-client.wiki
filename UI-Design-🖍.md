@@ -1,5 +1,7 @@
 # Landing Page
-용량이 줄지를 않아요.. ㅠㅠㅠㅠ
+
+# Landing Page - For Desktop
+![main-full](https://user-images.githubusercontent.com/69143207/111069229-76db0180-850f-11eb-9c94-3bee59bd0d34.gif)
 
 <br><br>
 
