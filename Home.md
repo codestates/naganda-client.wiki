@@ -13,4 +13,4 @@
 파트너와 **nAgAndA** 를 공유하고 의견을 나눠 보세요!
 <br><br>
 ## 🔧 사용 스택 및 스택 아키텍쳐
-바밤바밤바
+![stack](https://user-images.githubusercontent.com/65241463/111031543-65c8bc80-844b-11eb-832e-36afa0dfee32.png)
