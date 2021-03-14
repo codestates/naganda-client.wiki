@@ -11,6 +11,8 @@
 
 ---
 
+<img src="https://user-images.githubusercontent.com/65241463/111037526-c960e300-8467-11eb-9abe-a9523d925a7c.gif">
+
 ### `당신의 하루를 정리해 보세요!`
 
 **nAgAndA** 는 계획된 일정을 공유하고 정리할수 있는 서비스 입니다.
