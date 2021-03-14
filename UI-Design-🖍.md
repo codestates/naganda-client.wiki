@@ -36,9 +36,9 @@
 
 <br><br>
 
-## To Modify and delete UserInfo
+# My Page - To Modify and delete UserInfo
 
-![changeUserinfo](https://user-images.githubusercontent.com/69143207/111030304-c1437c00-8444-11eb-8ef3-b589c2aaf57d.gif)
+![modifyInfo](https://user-images.githubusercontent.com/69143207/111059950-b5a39400-84dc-11eb-883d-81e8ab395dea.gif)
 
 
 <br><br>
