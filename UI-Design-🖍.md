@@ -10,7 +10,7 @@
 <br><br>
 
 # Login Page
-![signin](https://user-images.githubusercontent.com/69143207/111029353-a6223d80-843f-11eb-8fb4-e30a086dfd7e.gif)
+![signin](https://user-images.githubusercontent.com/69143207/111059395-8c810480-84d8-11eb-9fa7-03c1a4d992d3.gif)
 
 <br><br>
 
