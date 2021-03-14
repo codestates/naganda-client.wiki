@@ -5,9 +5,13 @@
 
 <br><br>
 
+# Landing Page - For Tablet
+![main-half](https://user-images.githubusercontent.com/69143207/111069412-52335980-8510-11eb-8831-c1b3dacfcc8e.gif)
+
+<br><br>
+
 # SignUp Page
 ![signup](https://user-images.githubusercontent.com/69143207/111059299-e33a0e80-84d7-11eb-9c41-e7558f05625c.gif)
-
 
 <br><br>
 
