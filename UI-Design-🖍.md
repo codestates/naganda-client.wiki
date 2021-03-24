@@ -19,7 +19,7 @@
 <br><br>
 
 # 로그인 페이지
-![signin](https://user-images.githubusercontent.com/69143207/111059395-8c810480-84d8-11eb-9fa7-03c1a4d992d3.gif)
+![new-signin](https://user-images.githubusercontent.com/69143207/112295248-113d0100-8cd7-11eb-94e8-dc9c14d4433b.gif)
 
 <br><br>
 
