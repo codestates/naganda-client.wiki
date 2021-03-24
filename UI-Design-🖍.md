@@ -9,7 +9,7 @@
 <br><br>
 
 # 랜딩페이지 (For Mobile)
-<img width="600px" src="https://user-images.githubusercontent.com/69143207/112284399-8c4cea00-8ccc-11eb-81dd-f2b89eb37289.gif"/>
+<img width="500px" src="https://user-images.githubusercontent.com/69143207/112284399-8c4cea00-8ccc-11eb-81dd-f2b89eb37289.gif"/>
 
 <br><br>
 
