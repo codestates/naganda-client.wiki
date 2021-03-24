@@ -24,7 +24,7 @@
 <br><br>
 
 # 카카오 로그인 (Social Login)
-![kakaologin](https://user-images.githubusercontent.com/69143207/111059516-96efce00-84d9-11eb-83d0-d77409201295.gif)
+![new-sociallogin](https://user-images.githubusercontent.com/69143207/112323506-317bb880-8cf5-11eb-84a3-3282162db7db.gif)
 
 <br><br>
 
