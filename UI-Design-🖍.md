@@ -14,7 +14,7 @@
 <br><br>
 
 # 회원가입 페이지
-![signup](https://user-images.githubusercontent.com/69143207/111059299-e33a0e80-84d7-11eb-9c41-e7558f05625c.gif)
+![newsignup](https://user-images.githubusercontent.com/69143207/112294584-544aa480-8cd6-11eb-8d8a-969d45837203.gif)
 
 <br><br>
 
