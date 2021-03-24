@@ -60,7 +60,7 @@
 
 # 스케줄러 페이지
 
-![schedules](https://user-images.githubusercontent.com/69143207/111060326-4bd8b980-84df-11eb-9146-e70aa9a346e6.gif)
+![newSchedulerPage](https://user-images.githubusercontent.com/69143207/112300040-c8d41200-8cdb-11eb-91aa-6e438ecdf4e5.gif)
 
 <br><br>
 
