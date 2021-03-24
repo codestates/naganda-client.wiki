@@ -66,7 +66,7 @@
 
 # 스케줄러 페이지 - 스케줄 작성, 칸반보드 이동, 삭제
 
-![movingSchedule](https://user-images.githubusercontent.com/69143207/111060391-e1744900-84df-11eb-84fa-e5a2ddc068a3.gif)
+![moving-schedules](https://user-images.githubusercontent.com/69143207/112301817-acd17000-8cdd-11eb-8f1f-fedef4c5e28a.gif)
 
 <br><br>
 
