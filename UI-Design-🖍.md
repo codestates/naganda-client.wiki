@@ -49,7 +49,7 @@
 
 # My Page - To Modify Avatar (Image)
 
-![modifyAvatar](https://user-images.githubusercontent.com/69143207/111059875-0d8dcb00-84dc-11eb-8172-b65f0898afd4.gif)
+![change-avatar](https://user-images.githubusercontent.com/69143207/112279293-1e51f400-8cc7-11eb-8d33-0e8eecf52ad7.gif)
 
 <br><br>
 
