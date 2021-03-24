@@ -1,7 +1,7 @@
 # Landing Page
 
 # Landing Page - For Desktop
-![main-full](https://user-images.githubusercontent.com/69143207/111069229-76db0180-850f-11eb-9c94-3bee59bd0d34.gif)
+![modified-landingpage](https://user-images.githubusercontent.com/69143207/112281092-067b6f80-8cc9-11eb-8551-413915bb6f2a.gif)
 
 <br><br>
 
