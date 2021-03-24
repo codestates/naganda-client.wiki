@@ -55,7 +55,7 @@
 
 # My Page - To Modify and delete UserInfo
 
-![modifyInfo](https://user-images.githubusercontent.com/69143207/111059950-b5a39400-84dc-11eb-883d-81e8ab395dea.gif)
+![change-userinfo](https://user-images.githubusercontent.com/69143207/112280295-36764300-8cc8-11eb-8740-082e57dc3404.gif)
 
 
 <br><br>
