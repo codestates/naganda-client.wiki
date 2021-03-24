@@ -10,6 +10,7 @@
 
 # 랜딩페이지 (For Mobile)
 ![mobile](https://user-images.githubusercontent.com/69143207/112284399-8c4cea00-8ccc-11eb-81dd-f2b89eb37289.gif)
+<img width="400px" src="https://user-images.githubusercontent.com/69143207/112284399-8c4cea00-8ccc-11eb-81dd-f2b89eb37289.gif"/>
 
 <br><br>
 
