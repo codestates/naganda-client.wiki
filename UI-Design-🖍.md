@@ -29,7 +29,7 @@
 <br><br>
 
 # 게스트 로그인 (서비스 체험)
-![guestlogin](https://user-images.githubusercontent.com/69143207/111059595-27c6a980-84da-11eb-8f7c-6f2dcdb02141.gif)
+![new-guestlogin](https://user-images.githubusercontent.com/69143207/112298131-0a63bd80-8cda-11eb-83e7-be2b38bedd89.gif)
 
 <br><br>
 
