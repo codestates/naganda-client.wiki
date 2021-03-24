@@ -37,7 +37,7 @@
 
 # My Page
 
-![mypage](https://user-images.githubusercontent.com/69143207/111059747-54c78c00-84db-11eb-9f83-15452e32dd28.gif)
+![MyPage-small](https://user-images.githubusercontent.com/69143207/112278028-bc44bf00-8cc5-11eb-9a51-af5bfe43d825.gif)
 
 <br><br>
 
