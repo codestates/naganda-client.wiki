@@ -4,7 +4,6 @@
 <br><br>
 
 # 랜딩페이지 (For Tablet)
-![tablet-landing2](https://user-images.githubusercontent.com/69143207/112283669-bb169080-8ccb-11eb-93a3-edb26cd704a7.gif)
 <p align="center"><img src="https://user-images.githubusercontent.com/69143207/112283669-bb169080-8ccb-11eb-93a3-edb26cd704a7.gif"></p>
 
 <br><br>
