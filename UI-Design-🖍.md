@@ -58,7 +58,13 @@
 
 <br><br>
 
-# 스케줄러 페이지
+# 스케줄러 페이지 (변경 중)
+
+![scheduler-css](https://user-images.githubusercontent.com/69143207/112632569-a11bb000-8e7b-11eb-888b-2a07876ed027.gif)
+
+<br><br>
+
+# 스케줄러 페이지 (변경 전)
 
 ![newSchedulerPage](https://user-images.githubusercontent.com/69143207/112300040-c8d41200-8cdb-11eb-91aa-6e438ecdf4e5.gif)
 
